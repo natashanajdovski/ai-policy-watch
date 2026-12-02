@@ -1,28 +1,8 @@
 [
   {
-    "id": "hearing-119-119601",
-    "title": "“A Climate of Bias: How Environmental Activists Influence the Judiciary”",
-    "last_updated": "2026-11-24T14:03:42Z",
-    "source_url": "https://www.congress.gov/event/119th-congress/house-event/119601",
-    "added_at": "2026-11-12T18:09:24.543Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "artificial intelligence"
-    ],
-    "type": "hearing",
-    "status": "upcoming",
-    "committee": "House Judiciary Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet",
-    "chamber": "house",
-    "date_time": "2026-12-01T15:00:00Z",
-    "location": "2141, Rayburn House Office Building",
-    "witnesses": [],
-    "cspan_url": null,
-    "event_id": "119601"
-  },
-  {
     "id": "hearing-119-119619",
     "title": "“Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents”",
-    "last_updated": "2026-11-27T22:33:47Z",
+    "last_updated": "2026-12-01T18:04:19Z",
     "source_url": "https://www.congress.gov/event/119th-congress/house-event/119619",
     "added_at": "2026-11-25T19:58:02.809Z",
     "scope_reason": "keyword_match",
@@ -36,6 +16,7 @@
     "date_time": "2026-12-02T18:00:00Z",
     "location": "2154, Rayburn House Office Building",
     "witnesses": [
+      "Mr. Nick Leiserson, Institute for Security and Technology",
       "Mr. Neil Chilson, Abundance Institute",
       "Mr. Sam Rubin, Palo Alto Networks",
       "Mr. Morgan Plummer, Americans for Responsible Innovation"
@@ -46,7 +27,7 @@
   {
     "id": "hearing-119-119620",
     "title": "“Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents”",
-    "last_updated": "2026-11-27T21:03:39Z",
+    "last_updated": "2026-12-01T16:50:19Z",
     "source_url": "https://www.congress.gov/event/119th-congress/house-event/119620",
     "added_at": "2026-11-25T19:58:01.817Z",
     "scope_reason": "keyword_match",
@@ -60,6 +41,7 @@
     "date_time": "2026-12-02T18:00:00Z",
     "location": "2154, Rayburn House Office Building",
     "witnesses": [
+      "Mr. Nick Leiserson, Institute for Security and Technology",
       "Mr. Neil Chilson, Abundance Institute",
       "Mr. Sam Rubin, Palo Alto Networks",
       "Mr. Morgan Plummer, Americans for Responsible Innovation"
@@ -90,7 +72,7 @@
   {
     "id": "hearing-119-338880",
     "title": "Hearings to examine caregivers and AI, focusing on opportunities, challenges, and threats.",
-    "last_updated": "2026-11-19T21:08:40Z",
+    "last_updated": "2026-12-01T23:08:42Z",
     "source_url": "https://www.congress.gov/event/119th-congress/senate-event/338880",
     "added_at": "2026-11-20T18:42:27.547Z",
     "scope_reason": "keyword_match",
@@ -101,11 +83,60 @@
     "status": "upcoming",
     "committee": "Senate Aging (Special)",
     "chamber": "senate",
-    "date_time": "2026-12-02T20:30:00Z",
+    "date_time": "2026-12-02T21:00:00Z",
     "location": "G50, Dirksen Senate Office Building",
     "witnesses": [],
     "cspan_url": null,
     "event_id": "338880"
+  },
+  {
+    "id": "hearing-119-119623",
+    "title": "Innovation at Work: How Artificial Intelligence Is Improving American Lives and Advancing Discovery",
+    "last_updated": "2026-12-01T18:48:44Z",
+    "source_url": "https://www.congress.gov/event/119th-congress/house-event/119623",
+    "added_at": "2026-12-02T07:48:55.411Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "hearing",
+    "status": "past",
+    "committee": "House Science, Space, and Technology Subcommittee on Research and Technology",
+    "chamber": "house",
+    "date_time": "2026-12-01T19:00:00Z",
+    "location": "2318, Rayburn House Office Building",
+    "witnesses": [
+      "Ms. Olivia Gámez Holzhaus, Rhodium Scientific",
+      "Mr. Don Overton Jr., AllyVets",
+      "Dr. Terence Tao, niversity of California at Los Angeles",
+      "Dr. Gevorg Grigoryan, Generate: Biomedicines"
+    ],
+    "cspan_url": null,
+    "event_id": "119623"
+  },
+  {
+    "id": "hearing-119-119601",
+    "title": "“A Climate of Bias: How Environmental Activists Influence the Judiciary”",
+    "last_updated": "2026-12-01T20:03:37Z",
+    "source_url": "https://www.congress.gov/event/119th-congress/house-event/119601",
+    "added_at": "2026-11-12T18:09:24.543Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "hearing",
+    "status": "past",
+    "committee": "House Judiciary Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet",
+    "chamber": "house",
+    "date_time": "2026-12-01T15:00:00Z",
+    "location": "2141, Rayburn House Office Building",
+    "witnesses": [
+      "Mr. Michael Toth, Civitas Institute, University of Texas at Austin",
+      "Ms. Amanda Hollis-Brusky, Pomona College",
+      "The Honorable Michael Williams, West Virginia Attorney General’s Office, Solicitor General Division"
+    ],
+    "cspan_url": null,
+    "event_id": "119601"
   },
   {
     "id": "hearing-119-338785",
