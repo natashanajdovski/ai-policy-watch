@@ -1,8 +1,51 @@
 [
   {
+    "id": "hearing-119-119627",
+    "title": "The Rise of Robotics: The Next Front in the AI Arms Race",
+    "last_updated": "2026-12-02T21:49:19Z",
+    "source_url": "https://www.congress.gov/event/119th-congress/house-event/119627",
+    "added_at": "2026-12-03T12:29:51.243Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "ai"
+    ],
+    "type": "hearing",
+    "status": "upcoming",
+    "committee": "House Foreign Affairs South and Central Asia Subcommittee",
+    "chamber": "house",
+    "date_time": "2026-12-09T19:00:00Z",
+    "location": "2200, Rayburn House Office Building",
+    "witnesses": [
+      "Mr. Brendan Schulman, Boston Dynamics",
+      "Mr. Sam Bresnick, Center for Security and Emerging Technology"
+    ],
+    "cspan_url": null,
+    "event_id": "119627"
+  },
+  {
+    "id": "hearing-119-338880",
+    "title": "Hearings to examine caregivers and AI, focusing on opportunities, challenges, and threats.",
+    "last_updated": "2026-12-01T23:08:42Z",
+    "source_url": "https://www.congress.gov/event/119th-congress/senate-event/338880",
+    "added_at": "2026-11-20T18:42:27.547Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "ai"
+    ],
+    "type": "hearing",
+    "status": "past",
+    "committee": "Senate Aging (Special)",
+    "chamber": "senate",
+    "date_time": "2026-12-02T21:00:00Z",
+    "location": "G50, Dirksen Senate Office Building",
+    "witnesses": [],
+    "cspan_url": null,
+    "event_id": "338880"
+  },
+  {
     "id": "hearing-119-119619",
     "title": "“Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents”",
-    "last_updated": "2026-12-01T18:04:19Z",
+    "last_updated": "2026-12-02T22:04:29Z",
     "source_url": "https://www.congress.gov/event/119th-congress/house-event/119619",
     "added_at": "2026-11-25T19:58:02.809Z",
     "scope_reason": "keyword_match",
@@ -10,7 +53,7 @@
       "ai"
     ],
     "type": "hearing",
-    "status": "upcoming",
+    "status": "past",
     "committee": "House Oversight and Government Reform Subcommittee on Economic Growth, Energy Policy, and Regulatory Affairs",
     "chamber": "house",
     "date_time": "2026-12-02T18:00:00Z",
@@ -27,7 +70,7 @@
   {
     "id": "hearing-119-119620",
     "title": "“Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents”",
-    "last_updated": "2026-12-01T16:50:19Z",
+    "last_updated": "2026-12-02T22:04:25Z",
     "source_url": "https://www.congress.gov/event/119th-congress/house-event/119620",
     "added_at": "2026-11-25T19:58:01.817Z",
     "scope_reason": "keyword_match",
@@ -35,7 +78,7 @@
       "ai"
     ],
     "type": "hearing",
-    "status": "upcoming",
+    "status": "past",
     "committee": "House Oversight and Government Reform Subcommittee on Cybersecurity, Information Technology, and Government Innovation",
     "chamber": "house",
     "date_time": "2026-12-02T18:00:00Z",
@@ -60,7 +103,7 @@
       "ai"
     ],
     "type": "hearing",
-    "status": "upcoming",
+    "status": "past",
     "committee": "House Oversight and Government Reform Subcommittee on Cybersecurity, Information Technology, and Government Innovation",
     "chamber": "house",
     "date_time": "2026-12-02T18:00:00Z",
@@ -70,29 +113,9 @@
     "event_id": "119610"
   },
   {
-    "id": "hearing-119-338880",
-    "title": "Hearings to examine caregivers and AI, focusing on opportunities, challenges, and threats.",
-    "last_updated": "2026-12-01T23:08:42Z",
-    "source_url": "https://www.congress.gov/event/119th-congress/senate-event/338880",
-    "added_at": "2026-11-20T18:42:27.547Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "ai"
-    ],
-    "type": "hearing",
-    "status": "upcoming",
-    "committee": "Senate Aging (Special)",
-    "chamber": "senate",
-    "date_time": "2026-12-02T21:00:00Z",
-    "location": "G50, Dirksen Senate Office Building",
-    "witnesses": [],
-    "cspan_url": null,
-    "event_id": "338880"
-  },
-  {
     "id": "hearing-119-119623",
     "title": "Innovation at Work: How Artificial Intelligence Is Improving American Lives and Advancing Discovery",
-    "last_updated": "2026-12-01T18:48:44Z",
+    "last_updated": "2026-12-02T19:18:38Z",
     "source_url": "https://www.congress.gov/event/119th-congress/house-event/119623",
     "added_at": "2026-12-02T07:48:55.411Z",
     "scope_reason": "keyword_match",
@@ -921,6 +944,31 @@
     ],
     "cspan_url": null,
     "event_id": "118819"
+  },
+  {
+    "id": "hearing-119-118773",
+    "title": "Examining Biosecurity at the Intersection of AI and Biology",
+    "last_updated": "2026-12-02T11:40:35Z",
+    "source_url": "https://www.congress.gov/event/119th-congress/house-event/118773",
+    "added_at": "2026-12-03T12:30:10.254Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "ai"
+    ],
+    "type": "hearing",
+    "status": "past",
+    "committee": "House Energy and Commerce Subcommittee on Oversight and Investigations",
+    "chamber": "house",
+    "date_time": "2025-12-17T15:15:00Z",
+    "location": "2123, Rayburn House Office Building",
+    "witnesses": [
+      "Matthew McKnight, Ginkgo Bioworks",
+      "Fiona Havers, Former Lead of the Centers for Disease Control and Prevention Respiratory Virus Hospitalization Surveillance Network Team",
+      "James Diggans, Twist Bioscience Corporation",
+      "Jassi Pannu, Johns Hopkins Bloomberg School of Public Health and Johns Hopkins Center for Health Security"
+    ],
+    "cspan_url": null,
+    "event_id": "118773"
   },
   {
     "id": "hearing-119-337707",
