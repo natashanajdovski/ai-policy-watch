@@ -2,7 +2,7 @@
   {
     "id": "hearing-119-119627",
     "title": "The Rise of Robotics: The Next Front in the AI Arms Race",
-    "last_updated": "2026-12-02T21:49:19Z",
+    "last_updated": "2026-12-04T17:48:43Z",
     "source_url": "https://www.congress.gov/event/119th-congress/house-event/119627",
     "added_at": "2026-12-03T12:29:51.243Z",
     "scope_reason": "keyword_match",
@@ -16,11 +16,52 @@
     "date_time": "2026-12-09T19:00:00Z",
     "location": "2200, Rayburn House Office Building",
     "witnesses": [
-      "Mr. Brendan Schulman, Boston Dynamics",
-      "Mr. Sam Bresnick, Center for Security and Emerging Technology"
+      "Mr. Sam Bresnick, Center for Security and Emerging Technology",
+      "Mr. Kyle Chan, Brookings Institution",
+      "Mr. Brendan Schulman, Boston Dynamics"
     ],
     "cspan_url": null,
     "event_id": "119627"
+  },
+  {
+    "id": "hearing-119-119635",
+    "title": "“Agents of Change: The Current State of Artificial Intelligence Policy”",
+    "last_updated": "2026-12-03T14:49:30Z",
+    "source_url": "https://www.congress.gov/event/119th-congress/house-event/119635",
+    "added_at": "2026-12-04T19:15:00.674Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "hearing",
+    "status": "upcoming",
+    "committee": "House Judiciary Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet",
+    "chamber": "house",
+    "date_time": "2026-12-10T15:00:00Z",
+    "location": "2141, Rayburn House Office Building",
+    "witnesses": [],
+    "cspan_url": null,
+    "event_id": "119635"
+  },
+  {
+    "id": "hearing-119-119613",
+    "title": "“Not If, But When: Frontier AI, Encryption Risks, and America’s Readiness for a Major Incident”",
+    "last_updated": "2026-12-03T14:49:30Z",
+    "source_url": "https://www.congress.gov/event/119th-congress/house-event/119613",
+    "added_at": "2026-12-04T19:15:01.663Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "ai"
+    ],
+    "type": "hearing",
+    "status": "upcoming",
+    "committee": "Homeland Security Subcommittee on Cybersecurity and Infrastructure Protection",
+    "chamber": "house",
+    "date_time": "2026-12-10T15:00:00Z",
+    "location": "310, Cannon House Office Building",
+    "witnesses": [],
+    "cspan_url": null,
+    "event_id": "119613"
   },
   {
     "id": "hearing-119-338880",
