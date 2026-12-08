@@ -1,34 +1,5 @@
 [
   {
-    "id": "bill-119-hr11216",
-    "title": "To require the Secretary of Defense to assess the effects of artificial intelligence integration on warfighter effectiveness, skill retention, and operational readiness, and for other purposes.",
-    "last_updated": "2026-12-04T12:28:30Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11216",
-    "added_at": "2026-12-04T18:48:02.306Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "artificial intelligence"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "HR.11216",
-    "chamber": "house",
-    "congress": 119,
-    "sponsor": {
-      "name": "Rep. Houlahan, Chrissy [D-PA-6]",
-      "party": "D",
-      "state": "PA",
-      "bioguide_id": "H001085"
-    },
-    "introduced_date": "2026-12-03",
-    "last_action_date": "2026-12-03",
-    "last_action_text": "Referred to the House Committee on Armed Services.",
-    "committee": null,
-    "cosponsors_count": null,
-    "policy_area": null
-  },
-  {
     "id": "bill-119-s5856",
     "title": "A bill to incorporate independent monitors within artificial intelligence companies to evaluate and report risks relating to artificial intelligence and ensure transparency, and for other purposes.",
     "last_updated": "2026-12-04T11:56:28Z",
@@ -60,7 +31,7 @@
   {
     "id": "bill-119-s4199",
     "title": "Youth AI Privacy Act",
-    "last_updated": "2026-12-05T06:33:41Z",
+    "last_updated": "2026-12-08T21:11:23Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4199",
     "added_at": "2026-04-18T01:40:00.943Z",
     "scope_reason": "keyword_match",
@@ -85,6 +56,35 @@
     "committee": null,
     "cosponsors_count": null,
     "policy_area": "Science, Technology, Communications"
+  },
+  {
+    "id": "bill-119-hr11216",
+    "title": "To require the Secretary of Defense to assess the effects of artificial intelligence integration on warfighter effectiveness, skill retention, and operational readiness, and for other purposes.",
+    "last_updated": "2026-12-04T12:28:30Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11216",
+    "added_at": "2026-12-04T18:48:02.306Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HR.11216",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Houlahan, Chrissy [D-PA-6]",
+      "party": "D",
+      "state": "PA",
+      "bioguide_id": "H001085"
+    },
+    "introduced_date": "2026-12-03",
+    "last_action_date": "2026-12-03",
+    "last_action_text": "Referred to the House Committee on Armed Services.",
+    "committee": null,
+    "cosponsors_count": null,
+    "policy_area": null
   },
   {
     "id": "bill-119-s5824",
@@ -118,7 +118,7 @@
   {
     "id": "bill-119-s5171",
     "title": "Children's Artificial Intelligence Toy Safety Act of 2026",
-    "last_updated": "2026-12-07T23:21:22Z",
+    "last_updated": "2026-12-08T07:26:25Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5171",
     "added_at": "2026-07-30T11:54:37.730Z",
     "scope_reason": "keyword_match",

@@ -2,7 +2,7 @@
   {
     "id": "hearing-119-119627",
     "title": "The Rise of Robotics: The Next Front in the AI Arms Race",
-    "last_updated": "2026-12-07T18:03:45Z",
+    "last_updated": "2026-12-08T21:03:42Z",
     "source_url": "https://www.congress.gov/event/119th-congress/house-event/119627",
     "added_at": "2026-12-03T12:29:51.243Z",
     "scope_reason": "keyword_match",
@@ -24,6 +24,31 @@
     "event_id": "119627"
   },
   {
+    "id": "hearing-119-119613",
+    "title": "“Not If, But When: Frontier AI, Encryption Risks, and America’s Readiness for a Major Incident”",
+    "last_updated": "2026-12-08T20:48:44Z",
+    "source_url": "https://www.congress.gov/event/119th-congress/house-event/119613",
+    "added_at": "2026-12-04T19:15:01.663Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "ai"
+    ],
+    "type": "hearing",
+    "status": "upcoming",
+    "committee": "Homeland Security Subcommittee on Cybersecurity and Infrastructure Protection",
+    "chamber": "house",
+    "date_time": "2026-12-10T15:00:00Z",
+    "location": "310, Cannon House Office Building",
+    "witnesses": [
+      "Mr. Robert Lee, Dragos, Inc.",
+      "Ms. Stacy O'Mara, Armadin, Inc.",
+      "Ms. Tatyana Bolton, Operational Technology Cybersecurity Coalition",
+      "Ms. Aya Ibrahim, AI Now Institute"
+    ],
+    "cspan_url": null,
+    "event_id": "119613"
+  },
+  {
     "id": "hearing-119-119635",
     "title": "“Agents of Change: The Current State of Artificial Intelligence Policy”",
     "last_updated": "2026-12-03T14:49:30Z",
@@ -42,26 +67,6 @@
     "witnesses": [],
     "cspan_url": null,
     "event_id": "119635"
-  },
-  {
-    "id": "hearing-119-119613",
-    "title": "“Not If, But When: Frontier AI, Encryption Risks, and America’s Readiness for a Major Incident”",
-    "last_updated": "2026-12-03T14:49:30Z",
-    "source_url": "https://www.congress.gov/event/119th-congress/house-event/119613",
-    "added_at": "2026-12-04T19:15:01.663Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "ai"
-    ],
-    "type": "hearing",
-    "status": "upcoming",
-    "committee": "Homeland Security Subcommittee on Cybersecurity and Infrastructure Protection",
-    "chamber": "house",
-    "date_time": "2026-12-10T15:00:00Z",
-    "location": "310, Cannon House Office Building",
-    "witnesses": [],
-    "cspan_url": null,
-    "event_id": "119613"
   },
   {
     "id": "hearing-119-338880",
@@ -181,7 +186,7 @@
   {
     "id": "hearing-119-119601",
     "title": "“A Climate of Bias: How Environmental Activists Influence the Judiciary”",
-    "last_updated": "2026-12-01T20:03:37Z",
+    "last_updated": "2026-12-08T14:48:40Z",
     "source_url": "https://www.congress.gov/event/119th-congress/house-event/119601",
     "added_at": "2026-11-12T18:09:24.543Z",
     "scope_reason": "keyword_match",
