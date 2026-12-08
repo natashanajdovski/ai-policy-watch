@@ -60,7 +60,7 @@
   {
     "id": "bill-119-s4199",
     "title": "Youth AI Privacy Act",
-    "last_updated": "2026-12-04T12:03:28Z",
+    "last_updated": "2026-12-05T06:33:41Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4199",
     "added_at": "2026-04-18T01:40:00.943Z",
     "scope_reason": "keyword_match",
@@ -118,7 +118,7 @@
   {
     "id": "bill-119-s5171",
     "title": "Children's Artificial Intelligence Toy Safety Act of 2026",
-    "last_updated": "2026-12-03T06:08:25Z",
+    "last_updated": "2026-12-07T23:21:22Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5171",
     "added_at": "2026-07-30T11:54:37.730Z",
     "scope_reason": "keyword_match",
@@ -1542,7 +1542,7 @@
   {
     "id": "bill-119-hr10146",
     "title": "AI Advertising Disclosure Act",
-    "last_updated": "2026-11-10T14:15:17Z",
+    "last_updated": "2026-12-05T09:06:17Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/10146",
     "added_at": "2026-08-25T10:35:08.794Z",
     "scope_reason": "keyword_match",
@@ -1565,7 +1565,7 @@
     "last_action_date": "2026-08-24",
     "last_action_text": "Referred to the House Committee on Energy and Commerce.",
     "committee": null,
-    "cosponsors_count": 9,
+    "cosponsors_count": 10,
     "policy_area": "Commerce"
   },
   {

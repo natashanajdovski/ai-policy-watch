@@ -2,7 +2,7 @@
   {
     "id": "hearing-119-119627",
     "title": "The Rise of Robotics: The Next Front in the AI Arms Race",
-    "last_updated": "2026-12-04T17:48:43Z",
+    "last_updated": "2026-12-07T18:03:45Z",
     "source_url": "https://www.congress.gov/event/119th-congress/house-event/119627",
     "added_at": "2026-12-03T12:29:51.243Z",
     "scope_reason": "keyword_match",
@@ -17,8 +17,8 @@
     "location": "2200, Rayburn House Office Building",
     "witnesses": [
       "Mr. Sam Bresnick, Center for Security and Emerging Technology",
-      "Mr. Kyle Chan, Brookings Institution",
-      "Mr. Brendan Schulman, Boston Dynamics"
+      "Mr. Brendan Schulman, Boston Dynamics",
+      "Mr. Kyle Chan, Brookings Institution"
     ],
     "cspan_url": null,
     "event_id": "119627"
