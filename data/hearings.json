@@ -1,32 +1,28 @@
 [
   {
-    "id": "hearing-119-119627",
-    "title": "The Rise of Robotics: The Next Front in the AI Arms Race",
-    "last_updated": "2026-12-08T21:03:42Z",
-    "source_url": "https://www.congress.gov/event/119th-congress/house-event/119627",
-    "added_at": "2026-12-03T12:29:51.243Z",
+    "id": "hearing-119-119635",
+    "title": "“Agents of Change: The Current State of Artificial Intelligence Policy”",
+    "last_updated": "2026-12-09T13:05:13Z",
+    "source_url": "https://www.congress.gov/event/119th-congress/house-event/119635",
+    "added_at": "2026-12-04T19:15:00.674Z",
     "scope_reason": "keyword_match",
     "matched_keywords": [
-      "ai"
+      "artificial intelligence"
     ],
     "type": "hearing",
     "status": "upcoming",
-    "committee": "House Foreign Affairs South and Central Asia Subcommittee",
+    "committee": "House Judiciary Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet",
     "chamber": "house",
-    "date_time": "2026-12-09T19:00:00Z",
-    "location": "2200, Rayburn House Office Building",
-    "witnesses": [
-      "Mr. Sam Bresnick, Center for Security and Emerging Technology",
-      "Mr. Brendan Schulman, Boston Dynamics",
-      "Mr. Kyle Chan, Brookings Institution"
-    ],
+    "date_time": "2026-12-10T15:00:00Z",
+    "location": "2141, Rayburn House Office Building",
+    "witnesses": [],
     "cspan_url": null,
-    "event_id": "119627"
+    "event_id": "119635"
   },
   {
     "id": "hearing-119-119613",
     "title": "“Not If, But When: Frontier AI, Encryption Risks, and America’s Readiness for a Major Incident”",
-    "last_updated": "2026-12-08T20:48:44Z",
+    "last_updated": "2026-12-09T13:02:53Z",
     "source_url": "https://www.congress.gov/event/119th-congress/house-event/119613",
     "added_at": "2026-12-04T19:15:01.663Z",
     "scope_reason": "keyword_match",
@@ -49,24 +45,28 @@
     "event_id": "119613"
   },
   {
-    "id": "hearing-119-119635",
-    "title": "“Agents of Change: The Current State of Artificial Intelligence Policy”",
-    "last_updated": "2026-12-03T14:49:30Z",
-    "source_url": "https://www.congress.gov/event/119th-congress/house-event/119635",
-    "added_at": "2026-12-04T19:15:00.674Z",
+    "id": "hearing-119-119627",
+    "title": "The Rise of Robotics: The Next Front in the AI Arms Race",
+    "last_updated": "2026-12-09T13:01:08Z",
+    "source_url": "https://www.congress.gov/event/119th-congress/house-event/119627",
+    "added_at": "2026-12-03T12:29:51.243Z",
     "scope_reason": "keyword_match",
     "matched_keywords": [
-      "artificial intelligence"
+      "ai"
     ],
     "type": "hearing",
-    "status": "upcoming",
-    "committee": "House Judiciary Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet",
+    "status": "past",
+    "committee": "House Foreign Affairs South and Central Asia Subcommittee",
     "chamber": "house",
-    "date_time": "2026-12-10T15:00:00Z",
-    "location": "2141, Rayburn House Office Building",
-    "witnesses": [],
+    "date_time": "2026-12-09T19:00:00Z",
+    "location": "2200, Rayburn House Office Building",
+    "witnesses": [
+      "Mr. Sam Bresnick, Center for Security and Emerging Technology",
+      "Mr. Kyle Chan, Brookings Institution",
+      "Mr. Brendan Schulman, Boston Dynamics"
+    ],
     "cspan_url": null,
-    "event_id": "119635"
+    "event_id": "119627"
   },
   {
     "id": "hearing-119-338880",
