@@ -1,5 +1,353 @@
 [
   {
+    "id": "bill-119-hres1694",
+    "title": "Expressing the sense of the House of Representatives that the taxpayers of the United States must not be responsible for the bailout of artificial intelligence companies, their executives, or their investors, and that Congress must address the warning signs of systemic financial risk.",
+    "last_updated": "2026-12-11T16:44:34Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-resolution/1694",
+    "added_at": "2026-12-12T03:05:09.709Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HRES.1694",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Ocasio-Cortez, Alexandria [D-NY-14]",
+      "party": "D",
+      "state": "NY",
+      "bioguide_id": "O000172"
+    },
+    "introduced_date": "2026-12-10",
+    "last_action_date": "2026-12-10",
+    "last_action_text": "Referred to the House Committee on Financial Services.",
+    "committee": null,
+    "cosponsors_count": null,
+    "policy_area": "Finance and Financial Sector"
+  },
+  {
+    "id": "bill-119-sres995",
+    "title": "A resolution expressing the sense of the Senate that the taxpayers of the United States must not be responsible for the bailout of artificial intelligence companies, their executives, or their investors, and that Congress must address the warning signs of systemic financial risk.",
+    "last_updated": "2026-12-11T18:41:18Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-resolution/995",
+    "added_at": "2026-12-12T03:05:12.708Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "SRES.995",
+    "chamber": "senate",
+    "congress": 119,
+    "sponsor": {
+      "name": "Sen. Schiff, Adam B. [D-CA]",
+      "party": "D",
+      "state": "CA",
+      "bioguide_id": "S001150"
+    },
+    "introduced_date": "2026-12-10",
+    "last_action_date": "2026-12-10",
+    "last_action_text": "Referred to the Committee on Banking, Housing, and Urban Affairs. (text: CR S6169-6170)",
+    "committee": null,
+    "cosponsors_count": null,
+    "policy_area": null
+  },
+  {
+    "id": "bill-119-s5927",
+    "title": "A bill to amend title 17, United States Code, to clarify fair use exceptions relating to artificial intelligence training, and for other purposes.",
+    "last_updated": "2026-12-11T11:56:28Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5927",
+    "added_at": "2026-12-12T03:05:15.710Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "S.5927",
+    "chamber": "senate",
+    "congress": 119,
+    "sponsor": {
+      "name": "Sen. Blackburn, Marsha [R-TN]",
+      "party": "R",
+      "state": "TN",
+      "bioguide_id": "B001243"
+    },
+    "introduced_date": "2026-12-10",
+    "last_action_date": "2026-12-10",
+    "last_action_text": "Read twice and referred to the Committee on the Judiciary.",
+    "committee": null,
+    "cosponsors_count": 1,
+    "policy_area": null
+  },
+  {
+    "id": "bill-119-s5894",
+    "title": "A bill to require the Director of National Intelligence to establish a pilot program to assess the feasibility and advisability of facilitating the secure sharing or exchange of threat information with certain United States developers, deployers, and operators of artificial intelligence models and critical enabling infrastructure, and for other purposes.",
+    "last_updated": "2026-12-11T11:56:28Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5894",
+    "added_at": "2026-12-12T03:05:18.712Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "S.5894",
+    "chamber": "senate",
+    "congress": 119,
+    "sponsor": {
+      "name": "Sen. Rounds, Mike [R-SD]",
+      "party": "R",
+      "state": "SD",
+      "bioguide_id": "R000605"
+    },
+    "introduced_date": "2026-12-10",
+    "last_action_date": "2026-12-10",
+    "last_action_text": "Read twice and referred to the Select Committee on Intelligence.",
+    "committee": null,
+    "cosponsors_count": 1,
+    "policy_area": null
+  },
+  {
+    "id": "bill-119-s5896",
+    "title": "A bill to direct the Secretary of Commerce to support the adoption and use of open artificial intelligence models developed by the United States persons, and for other purposes.",
+    "last_updated": "2026-12-11T11:56:33Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5896",
+    "added_at": "2026-12-12T03:05:21.707Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "S.5896",
+    "chamber": "senate",
+    "congress": 119,
+    "sponsor": {
+      "name": "Sen. Cotton, Tom [R-AR]",
+      "party": "R",
+      "state": "AR",
+      "bioguide_id": "C001095"
+    },
+    "introduced_date": "2026-12-10",
+    "last_action_date": "2026-12-10",
+    "last_action_text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "committee": null,
+    "cosponsors_count": 1,
+    "policy_area": null
+  },
+  {
+    "id": "bill-119-hr11337",
+    "title": "To prohibit persons from distributing certain AI-generated content to impersonate covered individuals in connection with commercial use, to provide medical advice, and for other purposes.",
+    "last_updated": "2026-12-11T16:28:34Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11337",
+    "added_at": "2026-12-12T03:05:24.707Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "ai"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HR.11337",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Dingell, Debbie [D-MI-6]",
+      "party": "D",
+      "state": "MI",
+      "bioguide_id": "D000624"
+    },
+    "introduced_date": "2026-12-10",
+    "last_action_date": "2026-12-10",
+    "last_action_text": "Referred to the House Committee on Energy and Commerce.",
+    "committee": null,
+    "cosponsors_count": null,
+    "policy_area": null
+  },
+  {
+    "id": "bill-119-s5171",
+    "title": "Children's Artificial Intelligence Toy Safety Act of 2026",
+    "last_updated": "2026-12-11T18:50:02Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5171",
+    "added_at": "2026-07-30T11:54:37.730Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "passed_senate",
+    "bill_number": "S.5171",
+    "chamber": "senate",
+    "congress": 119,
+    "sponsor": {
+      "name": "Sen. Duckworth, Tammy [D-IL]",
+      "party": "D",
+      "state": "IL",
+      "bioguide_id": "D000622"
+    },
+    "introduced_date": "2026-07-29",
+    "last_action_date": "2026-12-10",
+    "last_action_text": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6151-6152; text: CR S6151-6152)",
+    "committee": null,
+    "cosponsors_count": 3,
+    "policy_area": "Commerce"
+  },
+  {
+    "id": "bill-119-hr11312",
+    "title": "To establish liability for injuries to nonusers caused by artificial intelligence, and for other purposes.",
+    "last_updated": "2026-12-10T21:43:31Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11312",
+    "added_at": "2026-12-12T03:04:46.442Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HR.11312",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Trahan, Lori [D-MA-3]",
+      "party": "D",
+      "state": "MA",
+      "bioguide_id": "T000482"
+    },
+    "introduced_date": "2026-12-09",
+    "last_action_date": "2026-12-09",
+    "last_action_text": "Referred to the House Committee on the Judiciary.",
+    "committee": null,
+    "cosponsors_count": 1,
+    "policy_area": null
+  },
+  {
+    "id": "bill-119-hr11305",
+    "title": "To require the Director of National Intelligence to establish a pilot program to assess the feasibility and advisability of facilitating the secure sharing or exchange of threat information with certain United States developers, deployers, and operators of artificial intelligence models and critical enabling infrastructure, and for other purposes.",
+    "last_updated": "2026-12-10T21:43:31Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11305",
+    "added_at": "2026-12-12T03:04:49.441Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HR.11305",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. LaHood, Darin [R-IL-16]",
+      "party": "R",
+      "state": "IL",
+      "bioguide_id": "L000585"
+    },
+    "introduced_date": "2026-12-09",
+    "last_action_date": "2026-12-09",
+    "last_action_text": "Referred to the House Permanent Select Committee on Intelligence.",
+    "committee": null,
+    "cosponsors_count": 1,
+    "policy_area": null
+  },
+  {
+    "id": "bill-119-s5889",
+    "title": "A bill to impose a moratorium on the construction or upgrading of artificial intelligence data centers for 1 year.",
+    "last_updated": "2026-12-10T11:56:26Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5889",
+    "added_at": "2026-12-12T03:04:55.427Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "S.5889",
+    "chamber": "senate",
+    "congress": 119,
+    "sponsor": {
+      "name": "Sen. Hawley, Josh [R-MO]",
+      "party": "R",
+      "state": "MO",
+      "bioguide_id": "H001089"
+    },
+    "introduced_date": "2026-12-09",
+    "last_action_date": "2026-12-09",
+    "last_action_text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "committee": null,
+    "cosponsors_count": null,
+    "policy_area": null
+  },
+  {
+    "id": "bill-119-s5886",
+    "title": "A bill to establish liability for injuries to nonusers caused by artificial intelligence, and for other purposes.",
+    "last_updated": "2026-12-10T11:56:29Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5886",
+    "added_at": "2026-12-12T03:05:03.707Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "S.5886",
+    "chamber": "senate",
+    "congress": 119,
+    "sponsor": {
+      "name": "Sen. Blumenthal, Richard [D-CT]",
+      "party": "D",
+      "state": "CT",
+      "bioguide_id": "B001277"
+    },
+    "introduced_date": "2026-12-09",
+    "last_action_date": "2026-12-09",
+    "last_action_text": "Read twice and referred to the Committee on the Judiciary.",
+    "committee": null,
+    "cosponsors_count": 1,
+    "policy_area": null
+  },
+  {
+    "id": "bill-119-hr11301",
+    "title": "To require covered platforms to collect and maintain registration information from users who upload or download certain artificial intelligence models, agents, and tools, and for other purposes.",
+    "last_updated": "2026-12-10T21:43:31Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11301",
+    "added_at": "2026-12-12T03:05:06.707Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HR.11301",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Gottheimer, Josh [D-NJ-5]",
+      "party": "D",
+      "state": "NJ",
+      "bioguide_id": "G000583"
+    },
+    "introduced_date": "2026-12-09",
+    "last_action_date": "2026-12-09",
+    "last_action_text": "Referred to the House Committee on Energy and Commerce.",
+    "committee": null,
+    "cosponsors_count": 1,
+    "policy_area": null
+  },
+  {
     "id": "bill-119-s4199",
     "title": "Youth AI Privacy Act",
     "last_updated": "2026-12-08T23:41:24Z",
@@ -114,35 +462,6 @@
     "committee": null,
     "cosponsors_count": null,
     "policy_area": null
-  },
-  {
-    "id": "bill-119-s5171",
-    "title": "Children's Artificial Intelligence Toy Safety Act of 2026",
-    "last_updated": "2026-12-08T07:26:25Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5171",
-    "added_at": "2026-07-30T11:54:37.730Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "artificial intelligence"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "S.5171",
-    "chamber": "senate",
-    "congress": 119,
-    "sponsor": {
-      "name": "Sen. Duckworth, Tammy [D-IL]",
-      "party": "D",
-      "state": "IL",
-      "bioguide_id": "D000622"
-    },
-    "introduced_date": "2026-07-29",
-    "last_action_date": "2026-11-30",
-    "last_action_text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 737.",
-    "committee": null,
-    "cosponsors_count": 3,
-    "policy_area": "Commerce"
   },
   {
     "id": "bill-119-s5785",
@@ -2847,7 +3166,7 @@
   {
     "id": "bill-119-hr2385",
     "title": "CREATE AI Act of 2025",
-    "last_updated": "2026-11-18T17:28:50Z",
+    "last_updated": "2026-12-10T19:58:59Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/2385",
     "added_at": "2026-04-18T01:39:09.906Z",
     "scope_reason": "keyword_match",
@@ -5601,6 +5920,35 @@
     "policy_area": "Government Operations and Politics"
   },
   {
+    "id": "bill-119-hr6909",
+    "title": "China AI Threat Assessment Act",
+    "last_updated": "2026-12-11T18:11:34Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/6909",
+    "added_at": "2026-04-18T01:37:15.751Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "ai"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HR.6909",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Vindman, Eugene Simon [D-VA-7]",
+      "party": "D",
+      "state": "VA",
+      "bioguide_id": "V000138"
+    },
+    "introduced_date": "2025-12-18",
+    "last_action_date": "2025-12-18",
+    "last_action_text": "Referred to the House Permanent Select Committee on Intelligence.",
+    "committee": null,
+    "cosponsors_count": 1,
+    "policy_area": "Armed Forces and National Security"
+  },
+  {
     "id": "bill-119-hres963",
     "title": "Condemning antisemitism in all its forms, including the proliferation and amplification of antisemitic content on artificial intelligence (AI) platforms, urging robust, transparent safeguards for AI, and recognizing stakeholders working to counter this threat.",
     "last_updated": "2026-09-19T23:13:45Z",
@@ -5629,35 +5977,6 @@
     "committee": null,
     "cosponsors_count": 30,
     "policy_area": "Science, Technology, Communications"
-  },
-  {
-    "id": "bill-119-hr6909",
-    "title": "China AI Threat Assessment Act",
-    "last_updated": "2026-01-21T16:43:19Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/6909",
-    "added_at": "2026-04-18T01:37:15.751Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "ai"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "HR.6909",
-    "chamber": "house",
-    "congress": 119,
-    "sponsor": {
-      "name": "Rep. Vindman, Eugene Simon [D-VA-7]",
-      "party": "D",
-      "state": "VA",
-      "bioguide_id": "V000138"
-    },
-    "introduced_date": "2025-12-18",
-    "last_action_date": "2025-12-18",
-    "last_action_text": "Referred to the House Permanent Select Committee on Intelligence.",
-    "committee": null,
-    "cosponsors_count": 1,
-    "policy_area": "Armed Forces and National Security"
   },
   {
     "id": "bill-119-s3557",
@@ -6417,7 +6736,7 @@
   {
     "id": "bill-119-hr5332",
     "title": "Liquid Cooling for AI Act of 2025",
-    "last_updated": "2026-03-20T08:06:56Z",
+    "last_updated": "2026-12-11T09:06:45Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/5332",
     "added_at": "2026-04-18T01:38:45.674Z",
     "scope_reason": "keyword_match",
@@ -6440,7 +6759,7 @@
     "last_action_date": "2025-09-11",
     "last_action_text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
     "committee": null,
-    "cosponsors_count": 11,
+    "cosponsors_count": 12,
     "policy_area": "Science, Technology, Communications"
   },
   {

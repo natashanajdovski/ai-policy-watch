@@ -10,12 +10,17 @@
       "artificial intelligence"
     ],
     "type": "hearing",
-    "status": "upcoming",
+    "status": "past",
     "committee": "House Judiciary Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet",
     "chamber": "house",
     "date_time": "2026-12-10T15:00:00Z",
     "location": "2141, Rayburn House Office Building",
-    "witnesses": [],
+    "witnesses": [
+      "Mr. Neil Chilson, Abundance Institute",
+      "Mr. Drew Bagley, CrowdStrike Holdings, Inc.",
+      "Mr. Benjamin Brooks, Black Forest Labs, Inc.",
+      "Ms. Chinmayi Sharma, Fordham School of Law"
+    ],
     "cspan_url": null,
     "event_id": "119635"
   },
@@ -30,16 +35,16 @@
       "ai"
     ],
     "type": "hearing",
-    "status": "upcoming",
+    "status": "past",
     "committee": "Homeland Security Subcommittee on Cybersecurity and Infrastructure Protection",
     "chamber": "house",
     "date_time": "2026-12-10T15:00:00Z",
     "location": "310, Cannon House Office Building",
     "witnesses": [
+      "Ms. Aya Ibrahim, AI Now Institute",
       "Mr. Robert Lee, Dragos, Inc.",
       "Ms. Stacy O'Mara, Armadin, Inc.",
-      "Ms. Tatyana Bolton, Operational Technology Cybersecurity Coalition",
-      "Ms. Aya Ibrahim, AI Now Institute"
+      "Ms. Tatyana Bolton, Operational Technology Cybersecurity Coalition"
     ],
     "cspan_url": null,
     "event_id": "119613"
