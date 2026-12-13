@@ -1,5 +1,63 @@
 [
   {
+    "id": "bill-119-s5932",
+    "title": "A bill to authorize the Director of the National Institute of Standards and Technology to arrange for the temporary assignment to the Institute of employees from private entities, institutions of higher education, and nonprofit organizations with expertise relating to artificial intelligence, and for other purposes.",
+    "last_updated": "2026-12-12T11:56:29Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5932",
+    "added_at": "2026-12-13T01:52:03.878Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "S.5932",
+    "chamber": "senate",
+    "congress": 119,
+    "sponsor": {
+      "name": "Sen. Rounds, Mike [R-SD]",
+      "party": "R",
+      "state": "SD",
+      "bioguide_id": "R000605"
+    },
+    "introduced_date": "2026-12-11",
+    "last_action_date": "2026-12-11",
+    "last_action_text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "committee": null,
+    "cosponsors_count": 1,
+    "policy_area": null
+  },
+  {
+    "id": "bill-119-s5171",
+    "title": "Children's Artificial Intelligence Toy Safety Act of 2026",
+    "last_updated": "2026-12-12T12:37:28Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5171",
+    "added_at": "2026-07-30T11:54:37.730Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "passed_senate",
+    "bill_number": "S.5171",
+    "chamber": "senate",
+    "congress": 119,
+    "sponsor": {
+      "name": "Sen. Duckworth, Tammy [D-IL]",
+      "party": "D",
+      "state": "IL",
+      "bioguide_id": "D000622"
+    },
+    "introduced_date": "2026-07-29",
+    "last_action_date": "2026-12-11",
+    "last_action_text": "Held at the desk.",
+    "committee": null,
+    "cosponsors_count": 3,
+    "policy_area": "Commerce"
+  },
+  {
     "id": "bill-119-hres1694",
     "title": "Expressing the sense of the House of Representatives that the taxpayers of the United States must not be responsible for the bailout of artificial intelligence companies, their executives, or their investors, and that Congress must address the warning signs of systemic financial risk.",
     "last_updated": "2026-12-11T16:44:34Z",
@@ -172,35 +230,6 @@
     "committee": null,
     "cosponsors_count": null,
     "policy_area": null
-  },
-  {
-    "id": "bill-119-s5171",
-    "title": "Children's Artificial Intelligence Toy Safety Act of 2026",
-    "last_updated": "2026-12-11T18:50:02Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5171",
-    "added_at": "2026-07-30T11:54:37.730Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "artificial intelligence"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "passed_senate",
-    "bill_number": "S.5171",
-    "chamber": "senate",
-    "congress": 119,
-    "sponsor": {
-      "name": "Sen. Duckworth, Tammy [D-IL]",
-      "party": "D",
-      "state": "IL",
-      "bioguide_id": "D000622"
-    },
-    "introduced_date": "2026-07-29",
-    "last_action_date": "2026-12-10",
-    "last_action_text": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6151-6152; text: CR S6151-6152)",
-    "committee": null,
-    "cosponsors_count": 3,
-    "policy_area": "Commerce"
   },
   {
     "id": "bill-119-hr11312",
@@ -2296,7 +2325,7 @@
   {
     "id": "bill-119-hr9917",
     "title": "AI Kill Switch Act",
-    "last_updated": "2026-12-09T09:05:40Z",
+    "last_updated": "2026-12-12T09:11:53Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/9917",
     "added_at": "2026-07-30T11:54:28.731Z",
     "scope_reason": "keyword_match",
@@ -2319,7 +2348,7 @@
     "last_action_date": "2026-07-24",
     "last_action_text": "Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.",
     "committee": null,
-    "cosponsors_count": 15,
+    "cosponsors_count": 16,
     "policy_area": "Government Operations and Politics"
   },
   {
@@ -6300,7 +6329,7 @@
   {
     "id": "bill-119-hr6334",
     "title": "Deepfake Liability Act",
-    "last_updated": "2025-12-10T17:47:46Z",
+    "last_updated": "2026-12-12T09:11:58Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/6334",
     "added_at": "2026-04-18T01:36:27.045Z",
     "scope_reason": "keyword_match",
@@ -6323,7 +6352,7 @@
     "last_action_date": "2025-12-01",
     "last_action_text": "Referred to the House Committee on Energy and Commerce.",
     "committee": null,
-    "cosponsors_count": 1,
+    "cosponsors_count": 2,
     "policy_area": "Science, Technology, Communications"
   },
   {
