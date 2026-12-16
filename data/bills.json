@@ -1,5 +1,63 @@
 [
   {
+    "id": "bill-119-hr11406",
+    "title": "To advance artificial intelligence safety and mitigate catastrophic risk through development of common standards for artificial intelligence model testing, evaluation, and verification, establish artificial intelligence diplomacy with the People's Republic of China, and for other purposes.",
+    "last_updated": "2026-12-15T14:43:32Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11406",
+    "added_at": "2026-12-16T04:42:12.479Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HR.11406",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Liccardo, Sam T. [D-CA-16]",
+      "party": "D",
+      "state": "CA",
+      "bioguide_id": "L000607"
+    },
+    "introduced_date": "2026-12-14",
+    "last_action_date": "2026-12-14",
+    "last_action_text": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "committee": null,
+    "cosponsors_count": 3,
+    "policy_area": null
+  },
+  {
+    "id": "bill-119-s5950",
+    "title": "A bill to amend title 18, United States Code, to prohibit United States persons from advancing artificial intelligence capabilities within the People's Republic of China, and for other purposes.",
+    "last_updated": "2026-12-15T11:56:24Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5950",
+    "added_at": "2026-12-16T04:43:57.959Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "S.5950",
+    "chamber": "senate",
+    "congress": 119,
+    "sponsor": {
+      "name": "Sen. Hawley, Josh [R-MO]",
+      "party": "R",
+      "state": "MO",
+      "bioguide_id": "H001089"
+    },
+    "introduced_date": "2026-12-14",
+    "last_action_date": "2026-12-14",
+    "last_action_text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+    "committee": null,
+    "cosponsors_count": null,
+    "policy_area": null
+  },
+  {
     "id": "bill-119-s5932",
     "title": "A bill to authorize the Director of the National Institute of Standards and Technology to arrange for the temporary assignment to the Institute of employees from private entities, institutions of higher education, and nonprofit organizations with expertise relating to artificial intelligence, and for other purposes.",
     "last_updated": "2026-12-12T11:56:29Z",
@@ -58,6 +116,35 @@
     "policy_area": "Commerce"
   },
   {
+    "id": "bill-119-hr11337",
+    "title": "To prohibit persons from distributing certain AI-generated content to impersonate covered individuals in connection with commercial use, to provide medical advice, and for other purposes.",
+    "last_updated": "2026-12-11T16:28:34Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11337",
+    "added_at": "2026-12-12T03:05:24.707Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "ai"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HR.11337",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Dingell, Debbie [D-MI-6]",
+      "party": "D",
+      "state": "MI",
+      "bioguide_id": "D000624"
+    },
+    "introduced_date": "2026-12-10",
+    "last_action_date": "2026-12-10",
+    "last_action_text": "Referred to the House Committee on Energy and Commerce.",
+    "committee": null,
+    "cosponsors_count": null,
+    "policy_area": null
+  },
+  {
     "id": "bill-119-hres1694",
     "title": "Expressing the sense of the House of Representatives that the taxpayers of the United States must not be responsible for the bailout of artificial intelligence companies, their executives, or their investors, and that Congress must address the warning signs of systemic financial risk.",
     "last_updated": "2026-12-11T16:44:34Z",
@@ -85,35 +172,6 @@
     "committee": null,
     "cosponsors_count": null,
     "policy_area": "Finance and Financial Sector"
-  },
-  {
-    "id": "bill-119-sres995",
-    "title": "A resolution expressing the sense of the Senate that the taxpayers of the United States must not be responsible for the bailout of artificial intelligence companies, their executives, or their investors, and that Congress must address the warning signs of systemic financial risk.",
-    "last_updated": "2026-12-11T18:41:18Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-resolution/995",
-    "added_at": "2026-12-12T03:05:12.708Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "artificial intelligence"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "SRES.995",
-    "chamber": "senate",
-    "congress": 119,
-    "sponsor": {
-      "name": "Sen. Schiff, Adam B. [D-CA]",
-      "party": "D",
-      "state": "CA",
-      "bioguide_id": "S001150"
-    },
-    "introduced_date": "2026-12-10",
-    "last_action_date": "2026-12-10",
-    "last_action_text": "Referred to the Committee on Banking, Housing, and Urban Affairs. (text: CR S6169-6170)",
-    "committee": null,
-    "cosponsors_count": null,
-    "policy_area": null
   },
   {
     "id": "bill-119-s5927",
@@ -203,30 +261,30 @@
     "policy_area": null
   },
   {
-    "id": "bill-119-hr11337",
-    "title": "To prohibit persons from distributing certain AI-generated content to impersonate covered individuals in connection with commercial use, to provide medical advice, and for other purposes.",
-    "last_updated": "2026-12-11T16:28:34Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11337",
-    "added_at": "2026-12-12T03:05:24.707Z",
+    "id": "bill-119-sres995",
+    "title": "A resolution expressing the sense of the Senate that the taxpayers of the United States must not be responsible for the bailout of artificial intelligence companies, their executives, or their investors, and that Congress must address the warning signs of systemic financial risk.",
+    "last_updated": "2026-12-11T18:41:18Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-resolution/995",
+    "added_at": "2026-12-12T03:05:12.708Z",
     "scope_reason": "keyword_match",
     "matched_keywords": [
-      "ai"
+      "artificial intelligence"
     ],
     "type": "bill",
     "status": "in_progress",
     "stage": "introduced",
-    "bill_number": "HR.11337",
-    "chamber": "house",
+    "bill_number": "SRES.995",
+    "chamber": "senate",
     "congress": 119,
     "sponsor": {
-      "name": "Rep. Dingell, Debbie [D-MI-6]",
+      "name": "Sen. Schiff, Adam B. [D-CA]",
       "party": "D",
-      "state": "MI",
-      "bioguide_id": "D000624"
+      "state": "CA",
+      "bioguide_id": "S001150"
     },
     "introduced_date": "2026-12-10",
     "last_action_date": "2026-12-10",
-    "last_action_text": "Referred to the House Committee on Energy and Commerce.",
+    "last_action_text": "Referred to the Committee on Banking, Housing, and Urban Affairs. (text: CR S6169-6170)",
     "committee": null,
     "cosponsors_count": null,
     "policy_area": null
@@ -291,13 +349,13 @@
   },
   {
     "id": "bill-119-s5889",
-    "title": "A bill to impose a moratorium on the construction or upgrading of artificial intelligence data centers for 1 year.",
-    "last_updated": "2026-12-10T11:56:26Z",
+    "title": "Moratorium on AI Data Centers Act",
+    "last_updated": "2026-12-16T04:23:20Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5889",
     "added_at": "2026-12-12T03:04:55.427Z",
     "scope_reason": "keyword_match",
     "matched_keywords": [
-      "artificial intelligence"
+      "ai"
     ],
     "type": "bill",
     "status": "in_progress",
@@ -522,6 +580,35 @@
     "policy_area": "Finance and Financial Sector"
   },
   {
+    "id": "bill-119-hr11055",
+    "title": "BRIDGE AI Act",
+    "last_updated": "2026-12-15T19:13:26Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11055",
+    "added_at": "2026-11-19T18:54:17.470Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "ai"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HR.11055",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Fong, Vince [R-CA-20]",
+      "party": "R",
+      "state": "CA",
+      "bioguide_id": "F000480"
+    },
+    "introduced_date": "2026-11-18",
+    "last_action_date": "2026-11-18",
+    "last_action_text": "Referred to the House Committee on Homeland Security.",
+    "committee": null,
+    "cosponsors_count": 1,
+    "policy_area": "Armed Forces and National Security"
+  },
+  {
     "id": "bill-119-hr11076",
     "title": "AI INSIGHT Act",
     "last_updated": "2026-11-24T06:38:45Z",
@@ -548,35 +635,6 @@
     "last_action_text": "Referred to the Committee on Homeland Security, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
     "committee": null,
     "cosponsors_count": null,
-    "policy_area": null
-  },
-  {
-    "id": "bill-119-hr11055",
-    "title": "BRIDGE AI Act",
-    "last_updated": "2026-11-25T07:23:37Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11055",
-    "added_at": "2026-11-19T18:54:17.470Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "ai"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "HR.11055",
-    "chamber": "house",
-    "congress": 119,
-    "sponsor": {
-      "name": "Rep. Fong, Vince [R-CA-20]",
-      "party": "R",
-      "state": "CA",
-      "bioguide_id": "F000480"
-    },
-    "introduced_date": "2026-11-18",
-    "last_action_date": "2026-11-18",
-    "last_action_text": "Referred to the House Committee on Homeland Security.",
-    "committee": null,
-    "cosponsors_count": 1,
     "policy_area": null
   },
   {
@@ -3193,11 +3251,11 @@
     "policy_area": "Science, Technology, Communications"
   },
   {
-    "id": "bill-119-hr2385",
-    "title": "CREATE AI Act of 2025",
-    "last_updated": "2026-12-14T18:36:28Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/2385",
-    "added_at": "2026-04-18T01:39:09.906Z",
+    "id": "bill-119-hr8893",
+    "title": "Protecting Consumers from Deceptive AI Act",
+    "last_updated": "2026-12-15T09:05:42Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/8893",
+    "added_at": "2026-05-20T12:27:55.110Z",
     "scope_reason": "keyword_match",
     "matched_keywords": [
       "ai"
@@ -3205,20 +3263,20 @@
     "type": "bill",
     "status": "in_progress",
     "stage": "introduced",
-    "bill_number": "HR.2385",
+    "bill_number": "HR.8893",
     "chamber": "house",
     "congress": 119,
     "sponsor": {
-      "name": "Rep. Obernolte, Jay [R-CA-23]",
-      "party": "R",
-      "state": "CA",
-      "bioguide_id": "O000019"
+      "name": "Rep. Foushee, Valerie P. [D-NC-4]",
+      "party": "D",
+      "state": "NC",
+      "bioguide_id": "F000477"
     },
-    "introduced_date": "2025-03-26",
+    "introduced_date": "2026-05-19",
     "last_action_date": "2026-06-25",
-    "last_action_text": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 29 - 0.",
+    "last_action_text": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 35 - 0.",
     "committee": null,
-    "cosponsors_count": 36,
+    "cosponsors_count": 6,
     "policy_area": "Science, Technology, Communications"
   },
   {
@@ -3248,35 +3306,6 @@
     "last_action_text": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 29 - 0.",
     "committee": null,
     "cosponsors_count": 7,
-    "policy_area": "Science, Technology, Communications"
-  },
-  {
-    "id": "bill-119-hr8893",
-    "title": "Protecting Consumers from Deceptive AI Act",
-    "last_updated": "2026-10-23T08:06:07Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/8893",
-    "added_at": "2026-05-20T12:27:55.110Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "ai"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "HR.8893",
-    "chamber": "house",
-    "congress": 119,
-    "sponsor": {
-      "name": "Rep. Foushee, Valerie P. [D-NC-4]",
-      "party": "D",
-      "state": "NC",
-      "bioguide_id": "F000477"
-    },
-    "introduced_date": "2026-05-19",
-    "last_action_date": "2026-06-25",
-    "last_action_text": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 35 - 0.",
-    "committee": null,
-    "cosponsors_count": 5,
     "policy_area": "Science, Technology, Communications"
   },
   {
@@ -3365,35 +3394,6 @@
     "committee": null,
     "cosponsors_count": 3,
     "policy_area": "Science, Technology, Communications"
-  },
-  {
-    "id": "bill-119-hr5584",
-    "title": "LIFT AI Act",
-    "last_updated": "2026-08-27T19:35:38Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/5584",
-    "added_at": "2026-04-18T01:36:39.157Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "ai"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "HR.5584",
-    "chamber": "house",
-    "congress": 119,
-    "sponsor": {
-      "name": "Rep. Kean, Thomas H. [R-NJ-7]",
-      "party": "R",
-      "state": "NJ",
-      "bioguide_id": "K000398"
-    },
-    "introduced_date": "2025-09-26",
-    "last_action_date": "2026-06-25",
-    "last_action_text": "Ordered to be Reported (Amended) by the Yeas and Nays: 34 - 1.",
-    "committee": null,
-    "cosponsors_count": 8,
-    "policy_area": "Education"
   },
   {
     "id": "bill-119-hr9333",
@@ -5487,7 +5487,7 @@
   {
     "id": "bill-119-hr3679",
     "title": "Small Business Artificial Intelligence Advancement Act",
-    "last_updated": "2026-09-08T18:03:40Z",
+    "last_updated": "2026-12-15T20:39:03Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/3679",
     "added_at": "2026-04-18T01:38:04.056Z",
     "scope_reason": "keyword_match",
@@ -7720,6 +7720,64 @@
     "policy_area": "Science, Technology, Communications"
   },
   {
+    "id": "bill-119-hr5584",
+    "title": "LIFT AI Act",
+    "last_updated": "2026-12-16T04:33:35Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/5584",
+    "added_at": "2026-04-18T01:36:39.157Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "ai"
+    ],
+    "type": "bill",
+    "status": "resolved",
+    "stage": "passed_house",
+    "bill_number": "HR.5584",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Kean, Thomas H. [R-NJ-7]",
+      "party": "R",
+      "state": "NJ",
+      "bioguide_id": "K000398"
+    },
+    "introduced_date": "2025-09-26",
+    "last_action_date": "2026-12-14",
+    "last_action_text": "Motion to reconsider laid on the table Agreed to without objection.",
+    "committee": null,
+    "cosponsors_count": 8,
+    "policy_area": "Education"
+  },
+  {
+    "id": "bill-119-hr2385",
+    "title": "CREATE AI Act of 2026",
+    "last_updated": "2026-12-16T04:38:26Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/2385",
+    "added_at": "2026-04-18T01:39:09.906Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "ai"
+    ],
+    "type": "bill",
+    "status": "resolved",
+    "stage": "passed_house",
+    "bill_number": "HR.2385",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Obernolte, Jay [R-CA-23]",
+      "party": "R",
+      "state": "CA",
+      "bioguide_id": "O000019"
+    },
+    "introduced_date": "2025-03-26",
+    "last_action_date": "2026-12-14",
+    "last_action_text": "Motion to reconsider laid on the table Agreed to without objection.",
+    "committee": null,
+    "cosponsors_count": 36,
+    "policy_area": "Science, Technology, Communications"
+  },
+  {
     "id": "bill-118-s5620",
     "title": "A bill to require the Government Accountability Office to conduct a study on the use of commercial-off-the-shelf products and artificial intelligence technologies by the Internal Revenue Service.",
     "last_updated": "2025-08-08T21:12:09Z",
@@ -8476,7 +8534,7 @@
   {
     "id": "bill-118-hr9197",
     "title": "Small Business Artificial Intelligence Advancement Act",
-    "last_updated": "2025-05-27T14:13:19Z",
+    "last_updated": "2026-12-15T20:39:03Z",
     "source_url": "https://www.congress.gov/bill/118th-congress/house-bill/9197",
     "added_at": "2026-04-18T01:43:50.201Z",
     "scope_reason": "keyword_match",
