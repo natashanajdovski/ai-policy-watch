@@ -1,5 +1,239 @@
 [
   {
+    "id": "bill-119-hr11476",
+    "title": "To amend the National Defense Authorization Act for Fiscal Year 2021 to reauthorize the Center for Artificial Intelligence of the National Oceanic and Atmospheric Administration, and for other purposes.",
+    "last_updated": "2026-12-17T12:30:01Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11476",
+    "added_at": "2026-12-17T16:20:10.910Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HR.11476",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Correa, J. Luis [D-CA-46]",
+      "party": "D",
+      "state": "CA",
+      "bioguide_id": "C001110"
+    },
+    "introduced_date": "2026-12-16",
+    "last_action_date": "2026-12-16",
+    "last_action_text": "Referred to the Committee on Natural Resources, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "committee": null,
+    "cosponsors_count": 1,
+    "policy_area": null
+  },
+  {
+    "id": "bill-119-hr11487",
+    "title": "To direct the Secretary of Energy to publish guidance for electric utilities relating to artificial intelligence and cybersecurity, and to direct the Federal Energy Regulatory Commission to submit a report on applications for incentive-based rate treatments.",
+    "last_updated": "2026-12-17T12:30:26Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11487",
+    "added_at": "2026-12-17T16:20:13.907Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HR.11487",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Fedorchak, Julie [R-ND-At Large]",
+      "party": "R",
+      "state": "ND",
+      "bioguide_id": "F000482"
+    },
+    "introduced_date": "2026-12-16",
+    "last_action_date": "2026-12-16",
+    "last_action_text": "Referred to the House Committee on Energy and Commerce.",
+    "committee": null,
+    "cosponsors_count": null,
+    "policy_area": null
+  },
+  {
+    "id": "bill-119-hr11497",
+    "title": "To establish the Federal Artificial Intelligence Commission, to require general purpose AI models with systemic risk be reviewed before public access, and for other purposes.",
+    "last_updated": "2026-12-17T12:30:31Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11497",
+    "added_at": "2026-12-17T16:20:16.908Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence",
+      "ai"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HR.11497",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Landsman, Greg [D-OH-1]",
+      "party": "D",
+      "state": "OH",
+      "bioguide_id": "L000601"
+    },
+    "introduced_date": "2026-12-16",
+    "last_action_date": "2026-12-16",
+    "last_action_text": "Referred to the House Committee on Energy and Commerce.",
+    "committee": null,
+    "cosponsors_count": null,
+    "policy_area": null
+  },
+  {
+    "id": "bill-119-hr11474",
+    "title": "To establish certain requirements with respect to AI-generated content and to establish the Commission on Artificial Intelligence Transparency, and for other purposes.",
+    "last_updated": "2026-12-17T12:30:38Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11474",
+    "added_at": "2026-12-17T16:20:19.908Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence",
+      "ai"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HR.11474",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Carter, Troy A. [D-LA-2]",
+      "party": "D",
+      "state": "LA",
+      "bioguide_id": "C001125"
+    },
+    "introduced_date": "2026-12-16",
+    "last_action_date": "2026-12-16",
+    "last_action_text": "Referred to the House Committee on Energy and Commerce.",
+    "committee": null,
+    "cosponsors_count": 2,
+    "policy_area": null
+  },
+  {
+    "id": "bill-119-s5995",
+    "title": "A bill to develop, validate, and maintain a Federal artificial intelligence risk assessment and safety framework for artificial intelligence applications across consequential domains.",
+    "last_updated": "2026-12-17T11:56:20Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5995",
+    "added_at": "2026-12-17T16:21:27.380Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "S.5995",
+    "chamber": "senate",
+    "congress": 119,
+    "sponsor": {
+      "name": "Sen. Kelly, Mark [D-AZ]",
+      "party": "D",
+      "state": "AZ",
+      "bioguide_id": "K000377"
+    },
+    "introduced_date": "2026-12-16",
+    "last_action_date": "2026-12-16",
+    "last_action_text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "committee": null,
+    "cosponsors_count": null,
+    "policy_area": null
+  },
+  {
+    "id": "bill-119-s6004",
+    "title": "A bill to establish a Federal examination program for certain developers of frontier artificial intelligence models to identify, assess, and monitor risks to the national security of the United States, and for other purposes.",
+    "last_updated": "2026-12-17T11:56:21Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6004",
+    "added_at": "2026-12-17T16:21:30.626Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "S.6004",
+    "chamber": "senate",
+    "congress": 119,
+    "sponsor": {
+      "name": "Sen. Kelly, Mark [D-AZ]",
+      "party": "D",
+      "state": "AZ",
+      "bioguide_id": "K000377"
+    },
+    "introduced_date": "2026-12-16",
+    "last_action_date": "2026-12-16",
+    "last_action_text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "committee": null,
+    "cosponsors_count": null,
+    "policy_area": null
+  },
+  {
+    "id": "bill-119-s5981",
+    "title": "A bill to require the Secretary of Homeland Security to partner with artificial intelligence cybersecurity defense providers, to reauthorize the State and Local Cybersecurity Grant Program, to establish a Federal cause of action and an affirmative defense regarding frontier artificial intelligence developers, to establish the Critical Infrastructure Cyber Recovery Fund, to authorize the National Laboratories to develop open-source artificial intelligence models, and for other purposes.",
+    "last_updated": "2026-12-17T11:56:22Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5981",
+    "added_at": "2026-12-17T16:21:33.681Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "S.5981",
+    "chamber": "senate",
+    "congress": 119,
+    "sponsor": {
+      "name": "Sen. King, Angus S., Jr. [I-ME]",
+      "party": "I",
+      "state": "ME",
+      "bioguide_id": "K000383"
+    },
+    "introduced_date": "2026-12-16",
+    "last_action_date": "2026-12-16",
+    "last_action_text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+    "committee": null,
+    "cosponsors_count": null,
+    "policy_area": null
+  },
+  {
+    "id": "bill-119-s5996",
+    "title": "A bill to require evidence-based safety cases for artificial intelligence systems used in high-risk military missions, establish requirements for approval of specific operational uses, ensure disclosure of material hazards, and provide accountability for undisclosed risks, and for other purposes.",
+    "last_updated": "2026-12-17T11:56:24Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5996",
+    "added_at": "2026-12-17T16:21:36.682Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "S.5996",
+    "chamber": "senate",
+    "congress": 119,
+    "sponsor": {
+      "name": "Sen. Kelly, Mark [D-AZ]",
+      "party": "D",
+      "state": "AZ",
+      "bioguide_id": "K000377"
+    },
+    "introduced_date": "2026-12-16",
+    "last_action_date": "2026-12-16",
+    "last_action_text": "Read twice and referred to the Committee on Armed Services.",
+    "committee": null,
+    "cosponsors_count": null,
+    "policy_area": null
+  },
+  {
     "id": "bill-119-hr5584",
     "title": "LIFT AI Act",
     "last_updated": "2026-12-16T14:34:04Z",
@@ -3891,7 +4125,7 @@
   {
     "id": "bill-119-hr9352",
     "title": "AI-Related Job Impacts Clarity Act",
-    "last_updated": "2026-09-03T08:06:33Z",
+    "last_updated": "2026-12-17T12:30:24Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/9352",
     "added_at": "2026-06-19T13:37:22.993Z",
     "scope_reason": "keyword_match",
@@ -3914,7 +4148,7 @@
     "last_action_date": "2026-06-18",
     "last_action_text": "Referred to the House Committee on Education and Workforce.",
     "committee": null,
-    "cosponsors_count": 3,
+    "cosponsors_count": 4,
     "policy_area": "Labor and Employment"
   },
   {
@@ -4034,6 +4268,35 @@
     "policy_area": null
   },
   {
+    "id": "bill-119-s4774",
+    "title": "Fraudulent Artificial Intelligence Regulations (FAIR) Elections Act of 2026",
+    "last_updated": "2026-12-17T12:03:24Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4774",
+    "added_at": "2026-06-14T11:59:52.492Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "S.4774",
+    "chamber": "senate",
+    "congress": 119,
+    "sponsor": {
+      "name": "Sen. Merkley, Jeff [D-OR]",
+      "party": "D",
+      "state": "OR",
+      "bioguide_id": "M001176"
+    },
+    "introduced_date": "2026-06-11",
+    "last_action_date": "2026-06-11",
+    "last_action_text": "Read twice and referred to the Committee on Rules and Administration.",
+    "committee": null,
+    "cosponsors_count": 6,
+    "policy_area": "Government Operations and Politics"
+  },
+  {
     "id": "bill-119-s4762",
     "title": "Generative AI Terrorism Risk Assessment Act",
     "last_updated": "2026-12-01T12:03:22Z",
@@ -4091,35 +4354,6 @@
     "committee": null,
     "cosponsors_count": 1,
     "policy_area": "Health"
-  },
-  {
-    "id": "bill-119-s4774",
-    "title": "Fraudulent Artificial Intelligence Regulations (FAIR) Elections Act of 2026",
-    "last_updated": "2026-06-30T21:24:49Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4774",
-    "added_at": "2026-06-14T11:59:52.492Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "artificial intelligence"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "S.4774",
-    "chamber": "senate",
-    "congress": 119,
-    "sponsor": {
-      "name": "Sen. Merkley, Jeff [D-OR]",
-      "party": "D",
-      "state": "OR",
-      "bioguide_id": "M001176"
-    },
-    "introduced_date": "2026-06-11",
-    "last_action_date": "2026-06-11",
-    "last_action_text": "Read twice and referred to the Committee on Rules and Administration.",
-    "committee": null,
-    "cosponsors_count": 5,
-    "policy_area": "Government Operations and Politics"
   },
   {
     "id": "bill-119-hr9279",
@@ -7372,6 +7606,35 @@
     "policy_area": "Government Operations and Politics"
   },
   {
+    "id": "bill-119-s1792",
+    "title": "AI Whistleblower Protection Act",
+    "last_updated": "2026-12-17T12:03:24Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/1792",
+    "added_at": "2026-04-18T01:36:11.974Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "ai"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "S.1792",
+    "chamber": "senate",
+    "congress": 119,
+    "sponsor": {
+      "name": "Sen. Grassley, Chuck [R-IA]",
+      "party": "R",
+      "state": "IA",
+      "bioguide_id": "G000386"
+    },
+    "introduced_date": "2025-05-15",
+    "last_action_date": "2025-05-15",
+    "last_action_text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+    "committee": null,
+    "cosponsors_count": 14,
+    "policy_area": "Labor and Employment"
+  },
+  {
     "id": "bill-119-hr3460",
     "title": "AI Whistleblower Protection Act",
     "last_updated": "2026-11-11T09:07:09Z",
@@ -7398,35 +7661,6 @@
     "last_action_text": "Referred to the House Committee on Education and Workforce.",
     "committee": null,
     "cosponsors_count": 10,
-    "policy_area": "Labor and Employment"
-  },
-  {
-    "id": "bill-119-s1792",
-    "title": "AI Whistleblower Protection Act",
-    "last_updated": "2026-10-02T11:03:20Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/1792",
-    "added_at": "2026-04-18T01:36:11.974Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "ai"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "S.1792",
-    "chamber": "senate",
-    "congress": 119,
-    "sponsor": {
-      "name": "Sen. Grassley, Chuck [R-IA]",
-      "party": "R",
-      "state": "IA",
-      "bioguide_id": "G000386"
-    },
-    "introduced_date": "2025-05-15",
-    "last_action_date": "2025-05-15",
-    "last_action_text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-    "committee": null,
-    "cosponsors_count": 13,
     "policy_area": "Labor and Employment"
   },
   {
