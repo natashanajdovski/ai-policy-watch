@@ -1,10 +1,10 @@
 [
   {
-    "id": "bill-119-hr11577",
-    "title": "To provide wage insurance and transition support to workers displaced by AI-related workforce reductions, primarily funded by royalties on AI model revenue, and for other purposes.",
-    "last_updated": "2026-12-18T09:07:17Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11577",
-    "added_at": "2026-12-18T16:07:48.723Z",
+    "id": "bill-119-hr11563",
+    "title": "To authorize appropriations for the Center for AI Standards and Innovation, and for other purposes.",
+    "last_updated": "2026-12-18T18:13:23Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11563",
+    "added_at": "2026-12-18T16:07:57.720Z",
     "scope_reason": "keyword_match",
     "matched_keywords": [
       "ai"
@@ -12,55 +12,26 @@
     "type": "bill",
     "status": "in_progress",
     "stage": "introduced",
-    "bill_number": "HR.11577",
+    "bill_number": "HR.11563",
     "chamber": "house",
     "congress": 119,
     "sponsor": {
-      "name": "Rep. Whitesides, George [D-CA-27]",
+      "name": "Rep. Ryan, Patrick [D-NY-18]",
       "party": "D",
-      "state": "CA",
-      "bioguide_id": "W000830"
+      "state": "NY",
+      "bioguide_id": "R000579"
     },
     "introduced_date": "2026-12-17",
     "last_action_date": "2026-12-17",
-    "last_action_text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "last_action_text": "Referred to the House Committee on Science, Space, and Technology.",
     "committee": null,
     "cosponsors_count": 1,
     "policy_area": null
   },
   {
-    "id": "bill-119-hr11568",
-    "title": "To exempt AI data centers from bonus depreciation and require data center operators to submit certain information relating to electricity and water use by data centers, and for other purposes.",
-    "last_updated": "2026-12-18T09:07:21Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11568",
-    "added_at": "2026-12-18T16:07:51.724Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "ai"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "HR.11568",
-    "chamber": "house",
-    "congress": 119,
-    "sponsor": {
-      "name": "Rep. Schneider, Bradley Scott [D-IL-10]",
-      "party": "D",
-      "state": "IL",
-      "bioguide_id": "S001190"
-    },
-    "introduced_date": "2026-12-17",
-    "last_action_date": "2026-12-17",
-    "last_action_text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-    "committee": null,
-    "cosponsors_count": null,
-    "policy_area": null
-  },
-  {
     "id": "bill-119-hr11554",
     "title": "To require reporting to the Energy Information Administration of energy and water consumption by artificial intelligence data centers, and for other purposes.",
-    "last_updated": "2026-12-18T09:07:26Z",
+    "last_updated": "2026-12-18T18:13:23Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11554",
     "added_at": "2026-12-18T16:07:54.722Z",
     "scope_reason": "keyword_match",
@@ -87,11 +58,11 @@
     "policy_area": null
   },
   {
-    "id": "bill-119-hr11563",
-    "title": "To authorize appropriations for the Center for AI Standards and Innovation, and for other purposes.",
-    "last_updated": "2026-12-18T09:07:41Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11563",
-    "added_at": "2026-12-18T16:07:57.720Z",
+    "id": "bill-119-hr11568",
+    "title": "To exempt AI data centers from bonus depreciation and require data center operators to submit certain information relating to electricity and water use by data centers, and for other purposes.",
+    "last_updated": "2026-12-18T18:13:23Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11568",
+    "added_at": "2026-12-18T16:07:51.724Z",
     "scope_reason": "keyword_match",
     "matched_keywords": [
       "ai"
@@ -99,18 +70,47 @@
     "type": "bill",
     "status": "in_progress",
     "stage": "introduced",
-    "bill_number": "HR.11563",
+    "bill_number": "HR.11568",
     "chamber": "house",
     "congress": 119,
     "sponsor": {
-      "name": "Rep. Ryan, Patrick [D-NY-18]",
+      "name": "Rep. Schneider, Bradley Scott [D-IL-10]",
       "party": "D",
-      "state": "NY",
-      "bioguide_id": "R000579"
+      "state": "IL",
+      "bioguide_id": "S001190"
     },
     "introduced_date": "2026-12-17",
     "last_action_date": "2026-12-17",
-    "last_action_text": "Referred to the House Committee on Science, Space, and Technology.",
+    "last_action_text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "committee": null,
+    "cosponsors_count": null,
+    "policy_area": null
+  },
+  {
+    "id": "bill-119-hr11577",
+    "title": "To provide wage insurance and transition support to workers displaced by AI-related workforce reductions, primarily funded by royalties on AI model revenue, and for other purposes.",
+    "last_updated": "2026-12-18T18:13:23Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11577",
+    "added_at": "2026-12-18T16:07:48.723Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "ai"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HR.11577",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Whitesides, George [D-CA-27]",
+      "party": "D",
+      "state": "CA",
+      "bioguide_id": "W000830"
+    },
+    "introduced_date": "2026-12-17",
+    "last_action_date": "2026-12-17",
+    "last_action_text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
     "committee": null,
     "cosponsors_count": 1,
     "policy_area": null
@@ -640,14 +640,43 @@
     "policy_area": null
   },
   {
+    "id": "bill-119-s5928",
+    "title": "Preventing Deepfakes of Intimate Images Act",
+    "last_updated": "2026-12-19T07:08:48Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5928",
+    "added_at": "2026-12-19T15:25:46.998Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "deepfake"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "S.5928",
+    "chamber": "senate",
+    "congress": 119,
+    "sponsor": {
+      "name": "Sen. Hassan, Margaret Wood [D-NH]",
+      "party": "D",
+      "state": "NH",
+      "bioguide_id": "H001076"
+    },
+    "introduced_date": "2026-12-11",
+    "last_action_date": "2026-12-11",
+    "last_action_text": "Read twice and referred to the Committee on the Judiciary.",
+    "committee": null,
+    "cosponsors_count": 1,
+    "policy_area": null
+  },
+  {
     "id": "bill-119-s5932",
-    "title": "A bill to authorize the Director of the National Institute of Standards and Technology to arrange for the temporary assignment to the Institute of employees from private entities, institutions of higher education, and nonprofit organizations with expertise relating to artificial intelligence, and for other purposes.",
-    "last_updated": "2026-12-12T11:56:29Z",
+    "title": "NIST Nest of AI Expertise Act",
+    "last_updated": "2026-12-19T07:08:48Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5932",
     "added_at": "2026-12-13T01:52:03.878Z",
     "scope_reason": "keyword_match",
     "matched_keywords": [
-      "artificial intelligence"
+      "ai"
     ],
     "type": "bill",
     "status": "in_progress",
@@ -727,35 +756,6 @@
     "policy_area": null
   },
   {
-    "id": "bill-119-hres1694",
-    "title": "Expressing the sense of the House of Representatives that the taxpayers of the United States must not be responsible for the bailout of artificial intelligence companies, their executives, or their investors, and that Congress must address the warning signs of systemic financial risk.",
-    "last_updated": "2026-12-11T16:44:34Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/house-resolution/1694",
-    "added_at": "2026-12-12T03:05:09.709Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "artificial intelligence"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "HRES.1694",
-    "chamber": "house",
-    "congress": 119,
-    "sponsor": {
-      "name": "Rep. Ocasio-Cortez, Alexandria [D-NY-14]",
-      "party": "D",
-      "state": "NY",
-      "bioguide_id": "O000172"
-    },
-    "introduced_date": "2026-12-10",
-    "last_action_date": "2026-12-10",
-    "last_action_text": "Referred to the House Committee on Financial Services.",
-    "committee": null,
-    "cosponsors_count": null,
-    "policy_area": "Finance and Financial Sector"
-  },
-  {
     "id": "bill-119-s5927",
     "title": "AI Fair Use Clarification Act",
     "last_updated": "2026-12-18T06:53:18Z",
@@ -787,7 +787,7 @@
   {
     "id": "bill-119-sres995",
     "title": "A resolution expressing the sense of the Senate that the taxpayers of the United States must not be responsible for the bailout of artificial intelligence companies, their executives, or their investors, and that Congress must address the warning signs of systemic financial risk.",
-    "last_updated": "2026-12-17T18:03:28Z",
+    "last_updated": "2026-12-18T16:36:26Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/senate-resolution/995",
     "added_at": "2026-12-12T03:05:12.708Z",
     "scope_reason": "keyword_match",
@@ -811,7 +811,36 @@
     "last_action_text": "Referred to the Committee on Banking, Housing, and Urban Affairs. (text: CR S6169-6170)",
     "committee": null,
     "cosponsors_count": null,
-    "policy_area": null
+    "policy_area": "Finance and Financial Sector"
+  },
+  {
+    "id": "bill-119-hres1694",
+    "title": "Expressing the sense of the House of Representatives that the taxpayers of the United States must not be responsible for the bailout of artificial intelligence companies, their executives, or their investors, and that Congress must address the warning signs of systemic financial risk.",
+    "last_updated": "2026-12-11T16:44:34Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-resolution/1694",
+    "added_at": "2026-12-12T03:05:09.709Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HRES.1694",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Ocasio-Cortez, Alexandria [D-NY-14]",
+      "party": "D",
+      "state": "NY",
+      "bioguide_id": "O000172"
+    },
+    "introduced_date": "2026-12-10",
+    "last_action_date": "2026-12-10",
+    "last_action_text": "Referred to the House Committee on Financial Services.",
+    "committee": null,
+    "cosponsors_count": null,
+    "policy_area": "Finance and Financial Sector"
   },
   {
     "id": "bill-119-s5894",
@@ -4065,6 +4094,64 @@
     "policy_area": "Science, Technology, Communications"
   },
   {
+    "id": "bill-119-hr8881",
+    "title": "SBA Artificial Intelligence Utilization Act of 2026",
+    "last_updated": "2026-12-19T13:50:38Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/8881",
+    "added_at": "2026-05-20T12:28:07.109Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "passed_house",
+    "bill_number": "HR.8881",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Finstad, Brad [R-MN-1]",
+      "party": "R",
+      "state": "MN",
+      "bioguide_id": "F000475"
+    },
+    "introduced_date": "2026-05-19",
+    "last_action_date": "2026-06-24",
+    "last_action_text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+    "committee": null,
+    "cosponsors_count": 1,
+    "policy_area": "Commerce"
+  },
+  {
+    "id": "bill-119-hr2152",
+    "title": "AI PLAN Act",
+    "last_updated": "2026-12-19T14:50:24Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/2152",
+    "added_at": "2026-04-18T01:36:34.120Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "ai"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HR.2152",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Nunn, Zachary [R-IA-3]",
+      "party": "R",
+      "state": "IA",
+      "bioguide_id": "N000193"
+    },
+    "introduced_date": "2025-03-14",
+    "last_action_date": "2026-06-24",
+    "last_action_text": "Placed on the Union Calendar, Calendar No. 615.",
+    "committee": null,
+    "cosponsors_count": 7,
+    "policy_area": "Finance and Financial Sector"
+  },
+  {
     "id": "bill-119-hr9442",
     "title": "Artificial Intelligence Data Center Moratorium Act",
     "last_updated": "2026-11-17T17:27:45Z",
@@ -4094,35 +4181,6 @@
     "policy_area": "Science, Technology, Communications"
   },
   {
-    "id": "bill-119-hr8881",
-    "title": "SBA Artificial Intelligence Utilization Act of 2026",
-    "last_updated": "2026-09-19T23:40:41Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/8881",
-    "added_at": "2026-05-20T12:28:07.109Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "artificial intelligence"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "passed_house",
-    "bill_number": "HR.8881",
-    "chamber": "house",
-    "congress": 119,
-    "sponsor": {
-      "name": "Rep. Finstad, Brad [R-MN-1]",
-      "party": "R",
-      "state": "MN",
-      "bioguide_id": "F000475"
-    },
-    "introduced_date": "2026-05-19",
-    "last_action_date": "2026-06-24",
-    "last_action_text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
-    "committee": null,
-    "cosponsors_count": 1,
-    "policy_area": "Commerce"
-  },
-  {
     "id": "bill-119-hr4801",
     "title": "Unleashing AI Innovation in Financial Services Act",
     "last_updated": "2026-09-19T23:35:51Z",
@@ -4149,35 +4207,6 @@
     "last_action_text": "Placed on the Union Calendar, Calendar No. 619.",
     "committee": null,
     "cosponsors_count": 3,
-    "policy_area": "Finance and Financial Sector"
-  },
-  {
-    "id": "bill-119-hr2152",
-    "title": "AI PLAN Act",
-    "last_updated": "2026-09-19T23:35:59Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/2152",
-    "added_at": "2026-04-18T01:36:34.120Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "ai"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "HR.2152",
-    "chamber": "house",
-    "congress": 119,
-    "sponsor": {
-      "name": "Rep. Nunn, Zachary [R-IA-3]",
-      "party": "R",
-      "state": "IA",
-      "bioguide_id": "N000193"
-    },
-    "introduced_date": "2025-03-14",
-    "last_action_date": "2026-06-24",
-    "last_action_text": "Placed on the Union Calendar, Calendar No. 615.",
-    "committee": null,
-    "cosponsors_count": 7,
     "policy_area": "Finance and Financial Sector"
   },
   {
@@ -4473,7 +4502,7 @@
   {
     "id": "bill-119-s4774",
     "title": "Fraudulent Artificial Intelligence Regulations (FAIR) Elections Act of 2026",
-    "last_updated": "2026-12-17T12:03:24Z",
+    "last_updated": "2026-12-18T18:44:44Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4774",
     "added_at": "2026-06-14T11:59:52.492Z",
     "scope_reason": "keyword_match",
