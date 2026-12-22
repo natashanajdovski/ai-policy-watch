@@ -913,6 +913,31 @@
     "event_id": "338022"
   },
   {
+    "id": "hearing-119-118980",
+    "title": "\"Building an AI-Ready America: Teaching in the AI Age\"",
+    "last_updated": "2026-12-22T14:03:30Z",
+    "source_url": "https://www.congress.gov/event/119th-congress/house-event/118980",
+    "added_at": "2026-12-22T18:09:24.374Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "ai"
+    ],
+    "type": "hearing",
+    "status": "past",
+    "committee": "House Education and Workforce Subcommittee on Early Childhood, Elementary, and Secondary Education",
+    "chamber": "house",
+    "date_time": "2026-02-24T19:00:00Z",
+    "location": "2175, Rayburn House Office Building",
+    "witnesses": [
+      "Ms. Michele Blatt, West Virginia Department of Education",
+      "Mr. Aneesh Sohoni, Teach for America",
+      "Dr. David Slykhuis",
+      "Mrs. Allyson Knox, Microsoft"
+    ],
+    "cspan_url": null,
+    "event_id": "118980"
+  },
+  {
     "id": "hearing-119-118953",
     "title": "“Building an AI-Ready America: Safer Workplaces Through Smarter Technology”",
     "last_updated": "2026-11-20T11:18:28Z",
