@@ -2,7 +2,7 @@
   {
     "id": "bill-119-hres1710",
     "title": "Expressing the sense of the House of Representatives that artificial intelligence should be referred to as Synthetic Intelligence, should not be recognized as a legal person and should not hold rights or exercise governmental authority under the Constitution or laws of the United States.",
-    "last_updated": "2026-12-22T09:05:28Z",
+    "last_updated": "2026-12-23T12:18:26Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/house-resolution/1710",
     "added_at": "2026-12-22T17:27:14.445Z",
     "scope_reason": "keyword_match",
@@ -118,7 +118,7 @@
   {
     "id": "bill-119-hr8747",
     "title": "K–12 AI Literacy and Readiness Act of 2026",
-    "last_updated": "2026-12-22T09:05:55Z",
+    "last_updated": "2026-12-23T06:48:27Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/8747",
     "added_at": "2026-06-02T14:06:01.599Z",
     "scope_reason": "keyword_match",
@@ -377,6 +377,35 @@
     "policy_area": null
   },
   {
+    "id": "bill-119-hr11497",
+    "title": "Federal AI Regulator Act",
+    "last_updated": "2026-12-23T12:23:22Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11497",
+    "added_at": "2026-12-17T16:20:16.908Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "ai"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HR.11497",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Landsman, Greg [D-OH-1]",
+      "party": "D",
+      "state": "OH",
+      "bioguide_id": "L000601"
+    },
+    "introduced_date": "2026-12-16",
+    "last_action_date": "2026-12-16",
+    "last_action_text": "Referred to the House Committee on Energy and Commerce.",
+    "committee": null,
+    "cosponsors_count": null,
+    "policy_area": null
+  },
+  {
     "id": "bill-119-s5995",
     "title": "A bill to develop, validate, and maintain a Federal artificial intelligence risk assessment and safety framework for artificial intelligence applications across consequential domains.",
     "last_updated": "2026-12-17T11:56:20Z",
@@ -488,36 +517,6 @@
     "introduced_date": "2026-12-16",
     "last_action_date": "2026-12-16",
     "last_action_text": "Read twice and referred to the Committee on Armed Services.",
-    "committee": null,
-    "cosponsors_count": null,
-    "policy_area": null
-  },
-  {
-    "id": "bill-119-hr11497",
-    "title": "To establish the Federal Artificial Intelligence Commission, to require general purpose AI models with systemic risk be reviewed before public access, and for other purposes.",
-    "last_updated": "2026-12-18T08:13:20Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11497",
-    "added_at": "2026-12-17T16:20:16.908Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "artificial intelligence",
-      "ai"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "HR.11497",
-    "chamber": "house",
-    "congress": 119,
-    "sponsor": {
-      "name": "Rep. Landsman, Greg [D-OH-1]",
-      "party": "D",
-      "state": "OH",
-      "bioguide_id": "L000601"
-    },
-    "introduced_date": "2026-12-16",
-    "last_action_date": "2026-12-16",
-    "last_action_text": "Referred to the House Committee on Energy and Commerce.",
     "committee": null,
     "cosponsors_count": null,
     "policy_area": null
@@ -642,7 +641,7 @@
   {
     "id": "bill-119-s5962",
     "title": "Tax AI Data Centers Act",
-    "last_updated": "2026-12-18T06:53:18Z",
+    "last_updated": "2026-12-22T21:04:24Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5962",
     "added_at": "2026-12-16T19:50:23.173Z",
     "scope_reason": "keyword_match",
@@ -666,7 +665,7 @@
     "last_action_text": "Read twice and referred to the Committee on Finance.",
     "committee": null,
     "cosponsors_count": 1,
-    "policy_area": null
+    "policy_area": "Taxation"
   },
   {
     "id": "bill-119-hr11462",
@@ -756,6 +755,35 @@
     "policy_area": "Science, Technology, Communications"
   },
   {
+    "id": "bill-119-hr11406",
+    "title": "International Artificial Intelligence Safety Act of 2026",
+    "last_updated": "2026-12-23T12:23:22Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11406",
+    "added_at": "2026-12-16T04:42:12.479Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HR.11406",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Liccardo, Sam T. [D-CA-16]",
+      "party": "D",
+      "state": "CA",
+      "bioguide_id": "L000607"
+    },
+    "introduced_date": "2026-12-14",
+    "last_action_date": "2026-12-14",
+    "last_action_text": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "committee": null,
+    "cosponsors_count": 3,
+    "policy_area": null
+  },
+  {
     "id": "bill-119-s5950",
     "title": "A bill to amend title 18, United States Code, to prohibit United States persons from advancing artificial intelligence capabilities within the People's Republic of China, and for other purposes.",
     "last_updated": "2026-12-15T11:56:24Z",
@@ -785,38 +813,9 @@
     "policy_area": null
   },
   {
-    "id": "bill-119-hr11406",
-    "title": "To advance artificial intelligence safety and mitigate catastrophic risk through development of common standards for artificial intelligence model testing, evaluation, and verification, establish artificial intelligence diplomacy with the People's Republic of China, and for other purposes.",
-    "last_updated": "2026-12-15T14:43:32Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11406",
-    "added_at": "2026-12-16T04:42:12.479Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "artificial intelligence"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "HR.11406",
-    "chamber": "house",
-    "congress": 119,
-    "sponsor": {
-      "name": "Rep. Liccardo, Sam T. [D-CA-16]",
-      "party": "D",
-      "state": "CA",
-      "bioguide_id": "L000607"
-    },
-    "introduced_date": "2026-12-14",
-    "last_action_date": "2026-12-14",
-    "last_action_text": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-    "committee": null,
-    "cosponsors_count": 3,
-    "policy_area": null
-  },
-  {
     "id": "bill-119-s5928",
     "title": "Preventing Deepfakes of Intimate Images Act",
-    "last_updated": "2026-12-19T07:08:48Z",
+    "last_updated": "2026-12-22T19:37:59Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5928",
     "added_at": "2026-12-19T15:25:46.998Z",
     "scope_reason": "keyword_match",
@@ -840,12 +839,12 @@
     "last_action_text": "Read twice and referred to the Committee on the Judiciary.",
     "committee": null,
     "cosponsors_count": 1,
-    "policy_area": null
+    "policy_area": "Crime and Law Enforcement"
   },
   {
     "id": "bill-119-s5932",
     "title": "NIST Nest of AI Expertise Act",
-    "last_updated": "2026-12-19T07:08:48Z",
+    "last_updated": "2026-12-22T20:19:44Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5932",
     "added_at": "2026-12-13T01:52:03.878Z",
     "scope_reason": "keyword_match",
@@ -869,7 +868,7 @@
     "last_action_text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
     "committee": null,
     "cosponsors_count": 1,
-    "policy_area": null
+    "policy_area": "Science, Technology, Communications"
   },
   {
     "id": "bill-119-s5171",
@@ -903,7 +902,7 @@
   {
     "id": "bill-119-s5927",
     "title": "AI Fair Use Clarification Act",
-    "last_updated": "2026-12-18T06:53:18Z",
+    "last_updated": "2026-12-22T19:28:17Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5927",
     "added_at": "2026-12-12T03:05:15.710Z",
     "scope_reason": "keyword_match",
@@ -927,12 +926,41 @@
     "last_action_text": "Read twice and referred to the Committee on the Judiciary.",
     "committee": null,
     "cosponsors_count": 1,
+    "policy_area": "Commerce"
+  },
+  {
+    "id": "bill-119-s5896",
+    "title": "Open-Source AI Leadership Act",
+    "last_updated": "2026-12-23T04:08:19Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5896",
+    "added_at": "2026-12-12T03:05:21.707Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "ai"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "S.5896",
+    "chamber": "senate",
+    "congress": 119,
+    "sponsor": {
+      "name": "Sen. Cotton, Tom [R-AR]",
+      "party": "R",
+      "state": "AR",
+      "bioguide_id": "C001095"
+    },
+    "introduced_date": "2026-12-10",
+    "last_action_date": "2026-12-10",
+    "last_action_text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "committee": null,
+    "cosponsors_count": 1,
     "policy_area": null
   },
   {
     "id": "bill-119-hr11337",
     "title": "Stop Medical Deepfakes Act",
-    "last_updated": "2026-12-16T09:23:25Z",
+    "last_updated": "2026-12-23T02:56:09Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11337",
     "added_at": "2026-12-12T03:05:24.707Z",
     "scope_reason": "keyword_match",
@@ -956,7 +984,7 @@
     "last_action_text": "Referred to the House Committee on Energy and Commerce.",
     "committee": null,
     "cosponsors_count": null,
-    "policy_area": null
+    "policy_area": "Commerce"
   },
   {
     "id": "bill-119-sres995",
@@ -1046,38 +1074,9 @@
     "policy_area": null
   },
   {
-    "id": "bill-119-s5896",
-    "title": "A bill to direct the Secretary of Commerce to support the adoption and use of open artificial intelligence models developed by the United States persons, and for other purposes.",
-    "last_updated": "2026-12-11T11:56:33Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5896",
-    "added_at": "2026-12-12T03:05:21.707Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "artificial intelligence"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "S.5896",
-    "chamber": "senate",
-    "congress": 119,
-    "sponsor": {
-      "name": "Sen. Cotton, Tom [R-AR]",
-      "party": "R",
-      "state": "AR",
-      "bioguide_id": "C001095"
-    },
-    "introduced_date": "2026-12-10",
-    "last_action_date": "2026-12-10",
-    "last_action_text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-    "committee": null,
-    "cosponsors_count": 1,
-    "policy_area": null
-  },
-  {
     "id": "bill-119-s5889",
     "title": "Moratorium on AI Data Centers Act",
-    "last_updated": "2026-12-16T04:23:20Z",
+    "last_updated": "2026-12-22T18:43:23Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5889",
     "added_at": "2026-12-12T03:04:55.427Z",
     "scope_reason": "keyword_match",
@@ -1101,7 +1100,7 @@
     "last_action_text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
     "committee": null,
     "cosponsors_count": null,
-    "policy_area": null
+    "policy_area": "Science, Technology, Communications"
   },
   {
     "id": "bill-119-hr11312",
@@ -1309,7 +1308,7 @@
   {
     "id": "bill-119-s5824",
     "title": "Defense Artificial Intelligence Oversight Act of 2026",
-    "last_updated": "2026-12-04T04:53:30Z",
+    "last_updated": "2026-12-22T19:47:46Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5824",
     "added_at": "2026-12-04T18:48:11.807Z",
     "scope_reason": "keyword_match",
@@ -1333,7 +1332,7 @@
     "last_action_text": "Read twice and referred to the Committee on Armed Services.",
     "committee": null,
     "cosponsors_count": null,
-    "policy_area": null
+    "policy_area": "Armed Forces and National Security"
   },
   {
     "id": "bill-119-s5785",
@@ -2209,6 +2208,35 @@
     "policy_area": null
   },
   {
+    "id": "bill-119-sres896",
+    "title": "A resolution expressing the sense of the Senate regarding the importance of religious freedom, authoritative texts, and transparency in artificial intelligence systems.",
+    "last_updated": "2026-12-23T15:29:13Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-resolution/896",
+    "added_at": "2026-09-24T14:44:16.806Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "passed_senate",
+    "bill_number": "SRES.896",
+    "chamber": "senate",
+    "congress": 119,
+    "sponsor": {
+      "name": "Sen. Lankford, James [R-OK]",
+      "party": "R",
+      "state": "OK",
+      "bioguide_id": "L000575"
+    },
+    "introduced_date": "2026-09-23",
+    "last_action_date": "2026-09-23",
+    "last_action_text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S4958; text: CR S4951)",
+    "committee": null,
+    "cosponsors_count": 1,
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
+  },
+  {
     "id": "bill-119-hr10418",
     "title": "VA Claims AI Accountability Act",
     "last_updated": "2026-10-28T19:43:54Z",
@@ -2265,35 +2293,6 @@
     "committee": null,
     "cosponsors_count": 3,
     "policy_area": "Commerce"
-  },
-  {
-    "id": "bill-119-sres896",
-    "title": "A resolution expressing the sense of the Senate regarding the importance of religious freedom, authoritative texts, and transparency in artificial intelligence systems.",
-    "last_updated": "2026-09-30T13:44:35Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-resolution/896",
-    "added_at": "2026-09-24T14:44:16.806Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "artificial intelligence"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "passed_senate",
-    "bill_number": "SRES.896",
-    "chamber": "senate",
-    "congress": 119,
-    "sponsor": {
-      "name": "Sen. Lankford, James [R-OK]",
-      "party": "R",
-      "state": "OK",
-      "bioguide_id": "L000575"
-    },
-    "introduced_date": "2026-09-23",
-    "last_action_date": "2026-09-23",
-    "last_action_text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S4958; text: CR S4951)",
-    "committee": null,
-    "cosponsors_count": 1,
-    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   {
     "id": "bill-119-s5493",
@@ -4241,7 +4240,7 @@
   {
     "id": "bill-119-hr8881",
     "title": "SBA Artificial Intelligence Utilization Act of 2026",
-    "last_updated": "2026-12-22T16:50:23Z",
+    "last_updated": "2026-12-23T15:50:23Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/8881",
     "added_at": "2026-05-20T12:28:07.109Z",
     "scope_reason": "keyword_match",
@@ -4270,7 +4269,7 @@
   {
     "id": "bill-119-hr2152",
     "title": "AI PLAN Act",
-    "last_updated": "2026-12-22T16:50:23Z",
+    "last_updated": "2026-12-23T15:50:23Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/2152",
     "added_at": "2026-04-18T01:36:34.120Z",
     "scope_reason": "keyword_match",
