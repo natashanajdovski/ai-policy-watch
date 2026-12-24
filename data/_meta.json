@@ -1,7 +1,7 @@
 {
-  "last_sync": "2026-12-23T18:28:03.573Z",
+  "last_sync": "2026-12-24T17:43:29.009Z",
   "bills_count": 388,
-  "rfis_count": 13,
+  "rfis_count": 12,
   "hearings_count": 55,
   "sync_sources": {
     "bills": "api.congress.gov",

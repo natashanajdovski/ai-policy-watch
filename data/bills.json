@@ -203,6 +203,35 @@
     "policy_area": null
   },
   {
+    "id": "bill-119-hr11563",
+    "title": "Funding for AI Evaluations Act",
+    "last_updated": "2026-12-24T07:38:29Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11563",
+    "added_at": "2026-12-18T16:07:57.720Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "ai"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HR.11563",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Ryan, Patrick [D-NY-18]",
+      "party": "D",
+      "state": "NY",
+      "bioguide_id": "R000579"
+    },
+    "introduced_date": "2026-12-17",
+    "last_action_date": "2026-12-17",
+    "last_action_text": "Referred to the House Committee on Science, Space, and Technology.",
+    "committee": null,
+    "cosponsors_count": 1,
+    "policy_area": null
+  },
+  {
     "id": "bill-119-s6062",
     "title": "A bill to require private health insurance plans to ensure that licensed health care professionals make adverse benefit determinations using their independent clinical judgment and that such determinations are not issued by, or dictated or determined by the output of, an artificial intelligence system, and for other purposes.",
     "last_updated": "2026-12-18T15:05:51Z",
@@ -290,35 +319,6 @@
     "policy_area": null
   },
   {
-    "id": "bill-119-hr11563",
-    "title": "To authorize appropriations for the Center for AI Standards and Innovation, and for other purposes.",
-    "last_updated": "2026-12-18T18:13:23Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11563",
-    "added_at": "2026-12-18T16:07:57.720Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "ai"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "HR.11563",
-    "chamber": "house",
-    "congress": 119,
-    "sponsor": {
-      "name": "Rep. Ryan, Patrick [D-NY-18]",
-      "party": "D",
-      "state": "NY",
-      "bioguide_id": "R000579"
-    },
-    "introduced_date": "2026-12-17",
-    "last_action_date": "2026-12-17",
-    "last_action_text": "Referred to the House Committee on Science, Space, and Technology.",
-    "committee": null,
-    "cosponsors_count": 1,
-    "policy_area": null
-  },
-  {
     "id": "bill-119-hr11577",
     "title": "To provide wage insurance and transition support to workers displaced by AI-related workforce reductions, primarily funded by royalties on AI model revenue, and for other purposes.",
     "last_updated": "2026-12-18T18:13:23Z",
@@ -403,6 +403,94 @@
     "last_action_text": "Referred to the House Committee on Energy and Commerce.",
     "committee": null,
     "cosponsors_count": null,
+    "policy_area": null
+  },
+  {
+    "id": "bill-119-hr11474",
+    "title": "To establish certain requirements with respect to AI-generated content and to establish the Commission on Artificial Intelligence Transparency, and for other purposes.",
+    "last_updated": "2026-12-18T08:13:20Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11474",
+    "added_at": "2026-12-17T16:20:19.908Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence",
+      "ai"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HR.11474",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Carter, Troy A. [D-LA-2]",
+      "party": "D",
+      "state": "LA",
+      "bioguide_id": "C001125"
+    },
+    "introduced_date": "2026-12-16",
+    "last_action_date": "2026-12-16",
+    "last_action_text": "Referred to the House Committee on Energy and Commerce.",
+    "committee": null,
+    "cosponsors_count": 2,
+    "policy_area": null
+  },
+  {
+    "id": "bill-119-hr11487",
+    "title": "To direct the Secretary of Energy to publish guidance for electric utilities relating to artificial intelligence and cybersecurity, and to direct the Federal Energy Regulatory Commission to submit a report on applications for incentive-based rate treatments.",
+    "last_updated": "2026-12-18T08:13:20Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11487",
+    "added_at": "2026-12-17T16:20:13.907Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HR.11487",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Fedorchak, Julie [R-ND-At Large]",
+      "party": "R",
+      "state": "ND",
+      "bioguide_id": "F000482"
+    },
+    "introduced_date": "2026-12-16",
+    "last_action_date": "2026-12-16",
+    "last_action_text": "Referred to the House Committee on Energy and Commerce.",
+    "committee": null,
+    "cosponsors_count": null,
+    "policy_area": null
+  },
+  {
+    "id": "bill-119-hr11476",
+    "title": "To amend the National Defense Authorization Act for Fiscal Year 2021 to reauthorize the Center for Artificial Intelligence of the National Oceanic and Atmospheric Administration, and for other purposes.",
+    "last_updated": "2026-12-18T08:13:20Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11476",
+    "added_at": "2026-12-17T16:20:10.910Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HR.11476",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Correa, J. Luis [D-CA-46]",
+      "party": "D",
+      "state": "CA",
+      "bioguide_id": "C001110"
+    },
+    "introduced_date": "2026-12-16",
+    "last_action_date": "2026-12-16",
+    "last_action_text": "Referred to the Committee on Natural Resources, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "committee": null,
+    "cosponsors_count": 1,
     "policy_area": null
   },
   {
@@ -519,94 +607,6 @@
     "last_action_text": "Read twice and referred to the Committee on Armed Services.",
     "committee": null,
     "cosponsors_count": null,
-    "policy_area": null
-  },
-  {
-    "id": "bill-119-hr11474",
-    "title": "To establish certain requirements with respect to AI-generated content and to establish the Commission on Artificial Intelligence Transparency, and for other purposes.",
-    "last_updated": "2026-12-18T08:13:20Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11474",
-    "added_at": "2026-12-17T16:20:19.908Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "artificial intelligence",
-      "ai"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "HR.11474",
-    "chamber": "house",
-    "congress": 119,
-    "sponsor": {
-      "name": "Rep. Carter, Troy A. [D-LA-2]",
-      "party": "D",
-      "state": "LA",
-      "bioguide_id": "C001125"
-    },
-    "introduced_date": "2026-12-16",
-    "last_action_date": "2026-12-16",
-    "last_action_text": "Referred to the House Committee on Energy and Commerce.",
-    "committee": null,
-    "cosponsors_count": 2,
-    "policy_area": null
-  },
-  {
-    "id": "bill-119-hr11487",
-    "title": "To direct the Secretary of Energy to publish guidance for electric utilities relating to artificial intelligence and cybersecurity, and to direct the Federal Energy Regulatory Commission to submit a report on applications for incentive-based rate treatments.",
-    "last_updated": "2026-12-18T08:13:20Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11487",
-    "added_at": "2026-12-17T16:20:13.907Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "artificial intelligence"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "HR.11487",
-    "chamber": "house",
-    "congress": 119,
-    "sponsor": {
-      "name": "Rep. Fedorchak, Julie [R-ND-At Large]",
-      "party": "R",
-      "state": "ND",
-      "bioguide_id": "F000482"
-    },
-    "introduced_date": "2026-12-16",
-    "last_action_date": "2026-12-16",
-    "last_action_text": "Referred to the House Committee on Energy and Commerce.",
-    "committee": null,
-    "cosponsors_count": null,
-    "policy_area": null
-  },
-  {
-    "id": "bill-119-hr11476",
-    "title": "To amend the National Defense Authorization Act for Fiscal Year 2021 to reauthorize the Center for Artificial Intelligence of the National Oceanic and Atmospheric Administration, and for other purposes.",
-    "last_updated": "2026-12-18T08:13:20Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11476",
-    "added_at": "2026-12-17T16:20:10.910Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "artificial intelligence"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "HR.11476",
-    "chamber": "house",
-    "congress": 119,
-    "sponsor": {
-      "name": "Rep. Correa, J. Luis [D-CA-46]",
-      "party": "D",
-      "state": "CA",
-      "bioguide_id": "C001110"
-    },
-    "introduced_date": "2026-12-16",
-    "last_action_date": "2026-12-16",
-    "last_action_text": "Referred to the Committee on Natural Resources, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-    "committee": null,
-    "cosponsors_count": 1,
     "policy_area": null
   },
   {
@@ -728,7 +728,7 @@
   {
     "id": "bill-119-hr2385",
     "title": "CREATE AI Act of 2026",
-    "last_updated": "2026-12-17T22:09:36Z",
+    "last_updated": "2026-12-23T17:50:53Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/2385",
     "added_at": "2026-04-18T01:39:09.906Z",
     "scope_reason": "keyword_match",
@@ -4240,7 +4240,7 @@
   {
     "id": "bill-119-hr8881",
     "title": "SBA Artificial Intelligence Utilization Act of 2026",
-    "last_updated": "2026-12-23T15:50:23Z",
+    "last_updated": "2026-12-24T15:50:22Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/8881",
     "added_at": "2026-05-20T12:28:07.109Z",
     "scope_reason": "keyword_match",
@@ -4269,7 +4269,7 @@
   {
     "id": "bill-119-hr2152",
     "title": "AI PLAN Act",
-    "last_updated": "2026-12-23T15:50:23Z",
+    "last_updated": "2026-12-24T16:50:20Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/2152",
     "added_at": "2026-04-18T01:36:34.120Z",
     "scope_reason": "keyword_match",
