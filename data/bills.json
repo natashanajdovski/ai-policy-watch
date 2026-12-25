@@ -232,6 +232,35 @@
     "policy_area": null
   },
   {
+    "id": "bill-119-hr11577",
+    "title": "AI Wage Insurance and Worker Transition Act",
+    "last_updated": "2026-12-25T02:53:19Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11577",
+    "added_at": "2026-12-18T16:07:48.723Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "ai"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HR.11577",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Whitesides, George [D-CA-27]",
+      "party": "D",
+      "state": "CA",
+      "bioguide_id": "W000830"
+    },
+    "introduced_date": "2026-12-17",
+    "last_action_date": "2026-12-17",
+    "last_action_text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "committee": null,
+    "cosponsors_count": 1,
+    "policy_area": null
+  },
+  {
     "id": "bill-119-s6062",
     "title": "A bill to require private health insurance plans to ensure that licensed health care professionals make adverse benefit determinations using their independent clinical judgment and that such determinations are not issued by, or dictated or determined by the output of, an artificial intelligence system, and for other purposes.",
     "last_updated": "2026-12-18T15:05:51Z",
@@ -316,35 +345,6 @@
     "last_action_text": "Read twice and referred to the Committee on Energy and Natural Resources.",
     "committee": null,
     "cosponsors_count": null,
-    "policy_area": null
-  },
-  {
-    "id": "bill-119-hr11577",
-    "title": "To provide wage insurance and transition support to workers displaced by AI-related workforce reductions, primarily funded by royalties on AI model revenue, and for other purposes.",
-    "last_updated": "2026-12-18T18:13:23Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11577",
-    "added_at": "2026-12-18T16:07:48.723Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "ai"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "HR.11577",
-    "chamber": "house",
-    "congress": 119,
-    "sponsor": {
-      "name": "Rep. Whitesides, George [D-CA-27]",
-      "party": "D",
-      "state": "CA",
-      "bioguide_id": "W000830"
-    },
-    "introduced_date": "2026-12-17",
-    "last_action_date": "2026-12-17",
-    "last_action_text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-    "committee": null,
-    "cosponsors_count": 1,
     "policy_area": null
   },
   {
@@ -697,35 +697,6 @@
     "policy_area": null
   },
   {
-    "id": "bill-119-hr5584",
-    "title": "LIFT AI Act",
-    "last_updated": "2026-12-17T18:23:22Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/5584",
-    "added_at": "2026-04-18T01:36:39.157Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "ai"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "passed_house",
-    "bill_number": "HR.5584",
-    "chamber": "house",
-    "congress": 119,
-    "sponsor": {
-      "name": "Rep. Kean, Thomas H. [R-NJ-7]",
-      "party": "R",
-      "state": "NJ",
-      "bioguide_id": "K000398"
-    },
-    "introduced_date": "2025-09-26",
-    "last_action_date": "2026-12-15",
-    "last_action_text": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-    "committee": null,
-    "cosponsors_count": 8,
-    "policy_area": "Education"
-  },
-  {
     "id": "bill-119-hr2385",
     "title": "CREATE AI Act of 2026",
     "last_updated": "2026-12-23T17:50:53Z",
@@ -753,6 +724,35 @@
     "committee": null,
     "cosponsors_count": 36,
     "policy_area": "Science, Technology, Communications"
+  },
+  {
+    "id": "bill-119-hr5584",
+    "title": "LIFT AI Act",
+    "last_updated": "2026-12-17T18:23:22Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/5584",
+    "added_at": "2026-04-18T01:36:39.157Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "ai"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "passed_house",
+    "bill_number": "HR.5584",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Kean, Thomas H. [R-NJ-7]",
+      "party": "R",
+      "state": "NJ",
+      "bioguide_id": "K000398"
+    },
+    "introduced_date": "2025-09-26",
+    "last_action_date": "2026-12-15",
+    "last_action_text": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "committee": null,
+    "cosponsors_count": 8,
+    "policy_area": "Education"
   },
   {
     "id": "bill-119-hr11406",
@@ -4240,7 +4240,7 @@
   {
     "id": "bill-119-hr8881",
     "title": "SBA Artificial Intelligence Utilization Act of 2026",
-    "last_updated": "2026-12-24T15:50:22Z",
+    "last_updated": "2026-12-25T16:35:51Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/8881",
     "added_at": "2026-05-20T12:28:07.109Z",
     "scope_reason": "keyword_match",
@@ -4269,7 +4269,7 @@
   {
     "id": "bill-119-hr2152",
     "title": "AI PLAN Act",
-    "last_updated": "2026-12-24T16:50:20Z",
+    "last_updated": "2026-12-25T15:50:25Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/2152",
     "added_at": "2026-04-18T01:36:34.120Z",
     "scope_reason": "keyword_match",
