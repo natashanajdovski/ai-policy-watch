@@ -176,7 +176,7 @@
   {
     "id": "bill-119-hr11577",
     "title": "AI Wage Insurance and Worker Transition Act",
-    "last_updated": "2026-12-25T02:53:19Z",
+    "last_updated": "2026-12-30T18:38:08Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11577",
     "added_at": "2026-12-18T16:07:48.723Z",
     "scope_reason": "keyword_match",
@@ -200,7 +200,7 @@
     "last_action_text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
     "committee": null,
     "cosponsors_count": 1,
-    "policy_area": null
+    "policy_area": "Taxation"
   },
   {
     "id": "bill-119-hr11537",
@@ -377,6 +377,35 @@
     "policy_area": null
   },
   {
+    "id": "bill-119-s6004",
+    "title": "Independent Artificial Intelligence Examiner Act",
+    "last_updated": "2026-12-30T12:23:18Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6004",
+    "added_at": "2026-12-17T16:21:30.626Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "S.6004",
+    "chamber": "senate",
+    "congress": 119,
+    "sponsor": {
+      "name": "Sen. Kelly, Mark [D-AZ]",
+      "party": "D",
+      "state": "AZ",
+      "bioguide_id": "K000377"
+    },
+    "introduced_date": "2026-12-16",
+    "last_action_date": "2026-12-16",
+    "last_action_text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "committee": null,
+    "cosponsors_count": null,
+    "policy_area": null
+  },
+  {
     "id": "bill-119-hr11497",
     "title": "Federal AI Regulator Act",
     "last_updated": "2026-12-23T12:23:22Z",
@@ -507,35 +536,6 @@
     "status": "in_progress",
     "stage": "introduced",
     "bill_number": "S.5995",
-    "chamber": "senate",
-    "congress": 119,
-    "sponsor": {
-      "name": "Sen. Kelly, Mark [D-AZ]",
-      "party": "D",
-      "state": "AZ",
-      "bioguide_id": "K000377"
-    },
-    "introduced_date": "2026-12-16",
-    "last_action_date": "2026-12-16",
-    "last_action_text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-    "committee": null,
-    "cosponsors_count": null,
-    "policy_area": null
-  },
-  {
-    "id": "bill-119-s6004",
-    "title": "A bill to establish a Federal examination program for certain developers of frontier artificial intelligence models to identify, assess, and monitor risks to the national security of the United States, and for other purposes.",
-    "last_updated": "2026-12-17T11:56:21Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6004",
-    "added_at": "2026-12-17T16:21:30.626Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "artificial intelligence"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "S.6004",
     "chamber": "senate",
     "congress": 119,
     "sponsor": {
@@ -4240,7 +4240,7 @@
   {
     "id": "bill-119-hr8881",
     "title": "SBA Artificial Intelligence Utilization Act of 2026",
-    "last_updated": "2026-12-29T16:50:24Z",
+    "last_updated": "2026-12-30T20:35:53Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/8881",
     "added_at": "2026-05-20T12:28:07.109Z",
     "scope_reason": "keyword_match",
@@ -4269,7 +4269,7 @@
   {
     "id": "bill-119-hr2152",
     "title": "AI PLAN Act",
-    "last_updated": "2026-12-29T17:50:28Z",
+    "last_updated": "2026-12-30T19:50:18Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/2152",
     "added_at": "2026-04-18T01:36:34.120Z",
     "scope_reason": "keyword_match",
