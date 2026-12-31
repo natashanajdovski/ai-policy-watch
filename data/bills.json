@@ -145,11 +145,11 @@
     "policy_area": null
   },
   {
-    "id": "bill-119-hr11563",
-    "title": "Funding for AI Evaluations Act",
-    "last_updated": "2026-12-24T07:38:29Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11563",
-    "added_at": "2026-12-18T16:07:57.720Z",
+    "id": "bill-119-s6062",
+    "title": "Doctors Not AI Act",
+    "last_updated": "2026-12-31T09:38:20Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6062",
+    "added_at": "2026-12-18T16:09:44.262Z",
     "scope_reason": "keyword_match",
     "matched_keywords": [
       "ai"
@@ -157,18 +157,18 @@
     "type": "bill",
     "status": "in_progress",
     "stage": "introduced",
-    "bill_number": "HR.11563",
-    "chamber": "house",
+    "bill_number": "S.6062",
+    "chamber": "senate",
     "congress": 119,
     "sponsor": {
-      "name": "Rep. Ryan, Patrick [D-NY-18]",
-      "party": "D",
-      "state": "NY",
-      "bioguide_id": "R000579"
+      "name": "Sen. Curtis, John R. [R-UT]",
+      "party": "R",
+      "state": "UT",
+      "bioguide_id": "C001114"
     },
     "introduced_date": "2026-12-17",
     "last_action_date": "2026-12-17",
-    "last_action_text": "Referred to the House Committee on Science, Space, and Technology.",
+    "last_action_text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
     "committee": null,
     "cosponsors_count": 1,
     "policy_area": null
@@ -201,6 +201,35 @@
     "committee": null,
     "cosponsors_count": 1,
     "policy_area": "Taxation"
+  },
+  {
+    "id": "bill-119-hr11563",
+    "title": "Funding for AI Evaluations Act",
+    "last_updated": "2026-12-24T07:38:29Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11563",
+    "added_at": "2026-12-18T16:07:57.720Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "ai"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HR.11563",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Ryan, Patrick [D-NY-18]",
+      "party": "D",
+      "state": "NY",
+      "bioguide_id": "R000579"
+    },
+    "introduced_date": "2026-12-17",
+    "last_action_date": "2026-12-17",
+    "last_action_text": "Referred to the House Committee on Science, Space, and Technology.",
+    "committee": null,
+    "cosponsors_count": 1,
+    "policy_area": null
   },
   {
     "id": "bill-119-hr11537",
@@ -258,35 +287,6 @@
     "last_action_text": "Referred to the House Committee on Energy and Commerce.",
     "committee": null,
     "cosponsors_count": null,
-    "policy_area": null
-  },
-  {
-    "id": "bill-119-s6062",
-    "title": "A bill to require private health insurance plans to ensure that licensed health care professionals make adverse benefit determinations using their independent clinical judgment and that such determinations are not issued by, or dictated or determined by the output of, an artificial intelligence system, and for other purposes.",
-    "last_updated": "2026-12-18T15:05:51Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6062",
-    "added_at": "2026-12-18T16:09:44.262Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "artificial intelligence"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "S.6062",
-    "chamber": "senate",
-    "congress": 119,
-    "sponsor": {
-      "name": "Sen. Curtis, John R. [R-UT]",
-      "party": "R",
-      "state": "UT",
-      "bioguide_id": "C001114"
-    },
-    "introduced_date": "2026-12-17",
-    "last_action_date": "2026-12-17",
-    "last_action_text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-    "committee": null,
-    "cosponsors_count": 1,
     "policy_area": null
   },
   {
@@ -377,6 +377,35 @@
     "policy_area": null
   },
   {
+    "id": "bill-119-s5995",
+    "title": "Artificial Intelligence Risk Assessment and Safety Act",
+    "last_updated": "2026-12-31T09:38:20Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5995",
+    "added_at": "2026-12-17T16:21:27.380Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "S.5995",
+    "chamber": "senate",
+    "congress": 119,
+    "sponsor": {
+      "name": "Sen. Kelly, Mark [D-AZ]",
+      "party": "D",
+      "state": "AZ",
+      "bioguide_id": "K000377"
+    },
+    "introduced_date": "2026-12-16",
+    "last_action_date": "2026-12-16",
+    "last_action_text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "committee": null,
+    "cosponsors_count": null,
+    "policy_area": null
+  },
+  {
     "id": "bill-119-s6004",
     "title": "Independent Artificial Intelligence Examiner Act",
     "last_updated": "2026-12-30T12:23:18Z",
@@ -401,6 +430,64 @@
     "introduced_date": "2026-12-16",
     "last_action_date": "2026-12-16",
     "last_action_text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "committee": null,
+    "cosponsors_count": null,
+    "policy_area": null
+  },
+  {
+    "id": "bill-119-s5981",
+    "title": "Artificial Intelligence Cybersecurity Defense Act of 2026",
+    "last_updated": "2026-12-31T09:38:21Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5981",
+    "added_at": "2026-12-17T16:21:33.681Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "artificial intelligence"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "S.5981",
+    "chamber": "senate",
+    "congress": 119,
+    "sponsor": {
+      "name": "Sen. King, Angus S., Jr. [I-ME]",
+      "party": "I",
+      "state": "ME",
+      "bioguide_id": "K000383"
+    },
+    "introduced_date": "2026-12-16",
+    "last_action_date": "2026-12-16",
+    "last_action_text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+    "committee": null,
+    "cosponsors_count": null,
+    "policy_area": null
+  },
+  {
+    "id": "bill-119-s5996",
+    "title": "Defense AI Accountability Act of 2026",
+    "last_updated": "2026-12-31T09:38:21Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5996",
+    "added_at": "2026-12-17T16:21:36.682Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "ai"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "S.5996",
+    "chamber": "senate",
+    "congress": 119,
+    "sponsor": {
+      "name": "Sen. Kelly, Mark [D-AZ]",
+      "party": "D",
+      "state": "AZ",
+      "bioguide_id": "K000377"
+    },
+    "introduced_date": "2026-12-16",
+    "last_action_date": "2026-12-16",
+    "last_action_text": "Read twice and referred to the Committee on Armed Services.",
     "committee": null,
     "cosponsors_count": null,
     "policy_area": null
@@ -523,96 +610,9 @@
     "policy_area": null
   },
   {
-    "id": "bill-119-s5995",
-    "title": "A bill to develop, validate, and maintain a Federal artificial intelligence risk assessment and safety framework for artificial intelligence applications across consequential domains.",
-    "last_updated": "2026-12-17T11:56:20Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5995",
-    "added_at": "2026-12-17T16:21:27.380Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "artificial intelligence"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "S.5995",
-    "chamber": "senate",
-    "congress": 119,
-    "sponsor": {
-      "name": "Sen. Kelly, Mark [D-AZ]",
-      "party": "D",
-      "state": "AZ",
-      "bioguide_id": "K000377"
-    },
-    "introduced_date": "2026-12-16",
-    "last_action_date": "2026-12-16",
-    "last_action_text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-    "committee": null,
-    "cosponsors_count": null,
-    "policy_area": null
-  },
-  {
-    "id": "bill-119-s5981",
-    "title": "A bill to require the Secretary of Homeland Security to partner with artificial intelligence cybersecurity defense providers, to reauthorize the State and Local Cybersecurity Grant Program, to establish a Federal cause of action and an affirmative defense regarding frontier artificial intelligence developers, to establish the Critical Infrastructure Cyber Recovery Fund, to authorize the National Laboratories to develop open-source artificial intelligence models, and for other purposes.",
-    "last_updated": "2026-12-17T11:56:22Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5981",
-    "added_at": "2026-12-17T16:21:33.681Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "artificial intelligence"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "S.5981",
-    "chamber": "senate",
-    "congress": 119,
-    "sponsor": {
-      "name": "Sen. King, Angus S., Jr. [I-ME]",
-      "party": "I",
-      "state": "ME",
-      "bioguide_id": "K000383"
-    },
-    "introduced_date": "2026-12-16",
-    "last_action_date": "2026-12-16",
-    "last_action_text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-    "committee": null,
-    "cosponsors_count": null,
-    "policy_area": null
-  },
-  {
-    "id": "bill-119-s5996",
-    "title": "A bill to require evidence-based safety cases for artificial intelligence systems used in high-risk military missions, establish requirements for approval of specific operational uses, ensure disclosure of material hazards, and provide accountability for undisclosed risks, and for other purposes.",
-    "last_updated": "2026-12-17T11:56:24Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5996",
-    "added_at": "2026-12-17T16:21:36.682Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "artificial intelligence"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "S.5996",
-    "chamber": "senate",
-    "congress": 119,
-    "sponsor": {
-      "name": "Sen. Kelly, Mark [D-AZ]",
-      "party": "D",
-      "state": "AZ",
-      "bioguide_id": "K000377"
-    },
-    "introduced_date": "2026-12-16",
-    "last_action_date": "2026-12-16",
-    "last_action_text": "Read twice and referred to the Committee on Armed Services.",
-    "committee": null,
-    "cosponsors_count": null,
-    "policy_area": null
-  },
-  {
     "id": "bill-119-s5962",
     "title": "Tax AI Data Centers Act",
-    "last_updated": "2026-12-22T21:04:24Z",
+    "last_updated": "2026-12-31T02:58:48Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5962",
     "added_at": "2026-12-16T19:50:23.173Z",
     "scope_reason": "keyword_match",
@@ -636,6 +636,35 @@
     "last_action_text": "Read twice and referred to the Committee on Finance.",
     "committee": null,
     "cosponsors_count": 1,
+    "policy_area": "Taxation"
+  },
+  {
+    "id": "bill-119-hr11462",
+    "title": "Tax AI Data Centers Act",
+    "last_updated": "2026-12-31T02:59:28Z",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11462",
+    "added_at": "2026-12-16T19:49:36.591Z",
+    "scope_reason": "keyword_match",
+    "matched_keywords": [
+      "ai"
+    ],
+    "type": "bill",
+    "status": "in_progress",
+    "stage": "introduced",
+    "bill_number": "HR.11462",
+    "chamber": "house",
+    "congress": 119,
+    "sponsor": {
+      "name": "Rep. Schneider, Bradley Scott [D-IL-10]",
+      "party": "D",
+      "state": "IL",
+      "bioguide_id": "S001190"
+    },
+    "introduced_date": "2026-12-15",
+    "last_action_date": "2026-12-15",
+    "last_action_text": "Referred to the House Committee on Ways and Means.",
+    "committee": null,
+    "cosponsors_count": null,
     "policy_area": "Taxation"
   },
   {
@@ -697,35 +726,6 @@
     "policy_area": null
   },
   {
-    "id": "bill-119-hr11462",
-    "title": "Tax AI Data Centers Act",
-    "last_updated": "2026-12-22T07:23:37Z",
-    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11462",
-    "added_at": "2026-12-16T19:49:36.591Z",
-    "scope_reason": "keyword_match",
-    "matched_keywords": [
-      "ai"
-    ],
-    "type": "bill",
-    "status": "in_progress",
-    "stage": "introduced",
-    "bill_number": "HR.11462",
-    "chamber": "house",
-    "congress": 119,
-    "sponsor": {
-      "name": "Rep. Schneider, Bradley Scott [D-IL-10]",
-      "party": "D",
-      "state": "IL",
-      "bioguide_id": "S001190"
-    },
-    "introduced_date": "2026-12-15",
-    "last_action_date": "2026-12-15",
-    "last_action_text": "Referred to the House Committee on Ways and Means.",
-    "committee": null,
-    "cosponsors_count": null,
-    "policy_area": null
-  },
-  {
     "id": "bill-119-hr5584",
     "title": "LIFT AI Act",
     "last_updated": "2026-12-17T18:23:22Z",
@@ -757,7 +757,7 @@
   {
     "id": "bill-119-hr11406",
     "title": "International Artificial Intelligence Safety Act of 2026",
-    "last_updated": "2026-12-23T12:23:22Z",
+    "last_updated": "2026-12-31T01:10:29Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11406",
     "added_at": "2026-12-16T04:42:12.479Z",
     "scope_reason": "keyword_match",
@@ -781,7 +781,7 @@
     "last_action_text": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
     "committee": null,
     "cosponsors_count": 3,
-    "policy_area": null
+    "policy_area": "International Affairs"
   },
   {
     "id": "bill-119-s5950",
@@ -4240,7 +4240,7 @@
   {
     "id": "bill-119-hr8881",
     "title": "SBA Artificial Intelligence Utilization Act of 2026",
-    "last_updated": "2026-12-30T20:35:53Z",
+    "last_updated": "2026-12-31T16:50:23Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/8881",
     "added_at": "2026-05-20T12:28:07.109Z",
     "scope_reason": "keyword_match",
@@ -4269,7 +4269,7 @@
   {
     "id": "bill-119-hr2152",
     "title": "AI PLAN Act",
-    "last_updated": "2026-12-30T19:50:18Z",
+    "last_updated": "2026-12-31T16:50:23Z",
     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/2152",
     "added_at": "2026-04-18T01:36:34.120Z",
     "scope_reason": "keyword_match",
